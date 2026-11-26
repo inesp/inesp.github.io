@@ -25,6 +25,45 @@ table.talks {
     opacity: 1;
   }
 
+  tbody tr.keynote {
+    outline: 2px solid $color-teal;
+    outline-offset: -2px;
+  }
+
+  tbody tr.keynote:hover {
+    background-color: $color-teal-light;
+    border-left-color: $color-teal;
+  }
+
+  .keynote-tag {
+    font-size: 0.85em;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $color-teal-dark;
+    margin-right: 0.5em;
+    display: inline-block;
+    padding: 0.1em 0.5em;
+    border: 1.5px solid $color-teal;
+    border-radius: 4px;
+    line-height: 1.4;
+  }
+
+  // on desktop the keynote tag sits above the title like a small eyebrow, tight so the row stays short
+  .keynote-tag-title {
+    display: block;
+    width: fit-content;
+    font-size: 0.7em;
+    padding: 0 0.45em;
+    margin: 0 0 0.15rem;
+    line-height: 1.5;
+  }
+
+  // desktop shows it before the title, mobile next to the date above the card
+  .keynote-tag-date {
+    display: none;
+  }
+
   .missed-tag {
     display: block;
     font-size: 0.85em;
@@ -277,6 +316,27 @@ table.talks {
           }
         }
       }
+    }
+
+    // every card already has a teal border: a keynote card gets a teal fill instead of the outline
+    tbody tr.keynote,
+    tbody tr.keynote:hover {
+      outline: none;
+      background: none;
+    }
+
+    tr.keynote::before {
+      background: $color-teal-light;
+    }
+
+    .keynote-tag-title {
+      display: none;
+    }
+
+    .keynote-tag-date {
+      display: inline;
+      margin: 0 0 0 0.75em;
+      font-size: 1em;
     }
 
     // upcoming talks glow a little teal

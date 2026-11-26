@@ -88,7 +88,7 @@
   biblio:
     - title: "Wikipedia: False consensus effect"
       link: https://en.wikipedia.org/wiki/False_consensus_effect
-  description: Knowing about cognitive biases is like **debugging our brain**. Devs spend tons of time fixing bugs in code, but biases are **the mental bugs** that mess with our decisions. And our code now decides **who gets a loan**, whose claim gets approved, when the doctor sees you.
+  description:
   abstract: |
     How many decisions did you make today for people you will never meet?
 

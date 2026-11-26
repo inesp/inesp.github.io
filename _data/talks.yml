@@ -1,3 +1,15 @@
+- conf: Voxxed Days Zurich 2027
+  link: https://vdz27.voxxeddays.ch/
+  date: 2027-03-09
+  flag: switzerland
+  location: Zurich, Switzerland
+  title: "Code Runs the World, Biases Run Our Brains"
+  keynote: true
+  video_link:
+  details_link: https://vdz27.voxxeddays.ch/speaker/ines-panker/
+  slides_link:
+  talk: code-runs-the-world
+
 - conf: QCon London 2027
   link: https://qconlondon.com
   date: 2027-04-13
