@@ -2,8 +2,6 @@
 series: Self-Documenting Code
 title: "Concept 3: Abstract functions and code patterns"
 tags: ["Self-Documenting Code"]
-prev_post: 2025-05-05-self-documented-code-part-II
-next_post: 2025-07-01-self-documented-code-part-IV
 biblio:
   - title: "Jeff Atwood: Falling Into The Pit of Success"
     link: https://blog.codinghorror.com/falling-into-the-pit-of-success/

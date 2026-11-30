@@ -2,8 +2,6 @@
 series: Self-Documenting Code
 title: "Concept 2: Error msgs with calls to action"
 tags: ["Self-Documenting Code"]
-prev_post: 2025-04-17-how-to-make-code-self-document-itself
-next_post: 2025-05-09-self-documented-code-part-III
 biblio:
   - title: "Elm: Compiler Errors for Humans"
     link: https://elm-lang.org/news/compiler-errors-for-humans

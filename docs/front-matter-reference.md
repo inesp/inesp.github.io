@@ -14,11 +14,6 @@ tags: ["Some Tag", "Another Tag"]
 # Series (optional) — see add-a-series.md. Must match a key in _data/topics.yml exactly.
 series: "Series Name"
 
-# Chapter links within a series (optional). Value is the filename, no date-prefixed
-# path and no extension. Verify with `make check-links`.
-prev_post: 2026-02-24-some-earlier-post-slug
-next_post: 2026-09-09-some-later-post-slug
-
 # Date of a substantial rewrite (optional). Shown next to "Published" on the post, and puts
 # the post in a "Recently updated" line on the home page for 30 days.
 updated: 2026-09-29
@@ -47,7 +42,6 @@ Field-by-field:
 - `tags`: Array of tag names (e.g. `["API Resilience Patterns", "Code Patterns"]`); each tag becomes a `/topic/<slug>/` page.
 - `series`: Optional series/collection name; must match a key in `_data/topics.yml` exactly. Adds a collection link above the title and groups the post under a shared topic page. See [add-a-series.md](add-a-series.md).
 - `biblio`: Optional array of `{title, link}` objects, rendered as an "External sources" section. On a series page (see [add-a-series.md](add-a-series.md)) the `biblio` lists of all posts in that series are merged, de-duplicated and sorted by title into an "All sources in this series" section.
-- `prev_post` / `next_post`: Optional post slugs linking chapters within a series. Verify with `make check-links`.
 - `no_next`: Optional boolean; set on the last post of a finished series so it doesn't show "Next chapter: To be continued...".
 - `updated`: Optional date of a substantial rewrite. The post header shows "Updated: <date>" next to "Published", and the home page shows the most recently updated post (other than the latest post) in a "Recently updated" line under the Latest card, for 30 days after that date. The 30 days are counted when the site is built, so the line disappears on the first build after that.
 - `intro_truncatewords`: Optional override for how many words of the excerpt to show in post listings.
@@ -120,10 +114,11 @@ One entry per talk, and it holds everything: the pitch shown on `/talks/`, and t
 - `abstract`: Optional longer text for the talk's own page, markdown, usually several paragraphs.
 - `series`: Optional series name, exactly as in `_data/topics.yml`. Every post in it contributes to the reference list.
 - `post_slugs`: Optional list of post slugs (the filename without the date prefix and extension). Use it alongside `series`, instead of it, or with several posts.
+- `biblio`: Optional array of `{title, link}` objects, extra sources for the talk that no post cites. Merged into the reference list.
 - `feature: true`: Optional. Shows the talk's card in the catalogue on `/talks/`. Without it the talk still gets its own page, it's just not listed.
 - `page: false`: Optional. Skips the landing page for a talk that shouldn't have one yet.
 
-The reference list on the page is collected from the `biblio` of every post named by `series` and `post_slugs` together, deduplicated by link and sorted by title. The series and each named post also get a button at the bottom of the page.
+The reference list on the page is collected from the talk's own `biblio` plus the `biblio` of every post named by `series` and `post_slugs`, deduplicated by link and sorted by title. The series and each named post also get a button at the bottom of the page.
 
 ### The pages under `talk/`
 

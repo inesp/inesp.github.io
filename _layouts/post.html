@@ -31,6 +31,12 @@ layout: default
       <div class="collection-title mb-1">
         <a href="{{ collection_url | relative_url }}">{{ collection_display }}</a>
       </div>
+      {% assign series_posts = site.posts | where: "series", page.series | reverse %}
+      <nav class="series-nav" aria-label="Series parts">
+        {%- for p in series_posts -%}
+          <a href="{{ p.url | relative_url }}" aria-label="Part {{ forloop.index }}: {{ p.title | escape }}" data-tip="{{ p.title | escape }}"{% if p.url == page.url %} class="current" aria-current="page"{% endif %}></a>
+        {%- endfor -%}
+      </nav>
     {% endif %}
 
     <h1 class=" mb-4" itemprop="name headline">{{ page.title }}</h1>
@@ -42,24 +48,22 @@ layout: default
 
   <div class="article-body {{ page.css | escape }} my-5" itemprop="articleBody">
 
-    {% if page.prev_post %}
-      {% assign prev = site.posts | where_exp: "p", "p.path contains page.prev_post" | first %}
-      {% if prev %}
-      <p>⏮️ <b>Previous chapter:</b> <a href="{{ prev.url | relative_url }}">{{ prev.title }}</a></p>
-      {% endif %}
-    {% endif %}
 
     {{ content }}
 
-    {% if page.next_post %}
-      {% assign next = site.posts | where_exp: "p", "p.path contains page.next_post" | first %}
+    {% if page.series %}
+      {% assign next = nil %}
+      {%- for p in series_posts -%}
+        {%- if p.url == page.url -%}{% assign next_index = forloop.index %}{%- endif -%}
+      {%- endfor -%}
+      {% assign next = series_posts[next_index] %}
       {% if next %}
       <h2>Next chapter</h2>
       <p>⏭️ <a href="{{ next.url | relative_url }}">{{ next.title }}</a></p>
-      {% endif %}
-    {% elsif page.series and page.no_next != true %}
+      {% elsif page.no_next != true %}
       <h2>Next chapter</h2>
       <p>⏭️ <em>To be continued...</em></p>
+      {% endif %}
     {% endif %}
 
     {%- include biblio.html -%}

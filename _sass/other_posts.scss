@@ -30,3 +30,33 @@
     border-radius: 2px;
   }
 }
+
+/* "Where next?" under the related posts: same heading style, no divider */
+.where-next-after-posts .where-next {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+
+  h4 {
+    text-align: center;
+    font-size: $h2-font-size;
+    margin-bottom: 3rem;
+  }
+
+  /* centered: group label on its own line above the centered items */
+  .where-next-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .where-next-label {
+    flex: none;
+  }
+
+  .where-next-series,
+  .where-next-topics {
+    justify-content: center;
+  }
+}

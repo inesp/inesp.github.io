@@ -75,10 +75,17 @@ related_posts is the two of them together, and feeds the reference list.{%- endc
 
 <div class="topic-page talk-page">
 
-  {%- comment -%}Every source cited by the related writing, sorted by title, duplicates removed.
+  {%- comment -%}Every source cited by the related writing, plus the talk's own extra biblio
+  from the catalogue, sorted by title, duplicates removed.
   Gathered up here so the jump link below the title knows whether there is anything to jump to.{%- endcomment -%}
   {%- assign talk_biblio = "" | split: "" -%}
   {%- assign seen_links = "" | split: "" -%}
+  {%- for source in talk.biblio -%}
+    {%- unless seen_links contains source.link -%}
+      {%- assign seen_links = seen_links | push: source.link -%}
+      {%- assign talk_biblio = talk_biblio | push: source -%}
+    {%- endunless -%}
+  {%- endfor -%}
   {%- for post in related_posts -%}
     {%- if post.biblio -%}
       {%- for source in post.biblio -%}

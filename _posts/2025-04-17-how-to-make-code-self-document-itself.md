@@ -7,7 +7,6 @@ biblio:
   - title: "Jim Shore: Fail Fast (IEEE Software, 2004)"
     link: https://www.martinfowler.com/ieeeSoftware/failFast.pdf
 tags: ["Self-Documenting Code"]
-next_post: 2025-05-05-self-documented-code-part-II
 ---
 
 **How much documentation, dev-documentation does your app have?** Presumably less than it should have. At least according to new hires. 

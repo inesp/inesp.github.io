@@ -4,7 +4,6 @@ series: "The Algorithm Decided"
 reviewer: Yannick Kirschhoffer
 reviewer_url: https://alcibiade.org/
 tags: ["The Algorithm Decided"]
-prev_post: 2026-11-01-algo-missing-data
 image: /assets/algorithm-decided/matthew-loop-everywhere.png
 biblio:
   - link: https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf
