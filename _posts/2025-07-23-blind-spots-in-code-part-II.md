@@ -2,7 +2,6 @@
 series: Cognitive Biases in Code
 title: "Exhibit B: I Just Need to Confirm Something (But I'm Pretty Sure I'm Right)"
 tags: ["Cognitive Biases in Code", "Engineering Research"]
-next_post: 2026-03-23-blind-spots-in-code-part-III
 biblio:
   - title: "Wikipedia: Confirmation bias"
     link: https://en.wikipedia.org/wiki/Confirmation_bias

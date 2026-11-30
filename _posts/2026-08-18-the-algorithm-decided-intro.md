@@ -4,7 +4,6 @@ series: "The Algorithm Decided"
 reviewer: Yannick Kirschhoffer
 reviewer_url: https://alcibiade.org/
 tags: ["The Algorithm Decided"]
-next_post: 2026-10-23-algo-regression-to-mean
 image: /assets/algorithm-decided/change-failure-rate-by-system.png
 biblio: 
   - link: https://www.youtube.com/watch?v=I-FTa_-fwB0

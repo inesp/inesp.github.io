@@ -14,10 +14,6 @@ tags: ["Some Tag", "Another Tag"]
 # Series (optional) — see add-a-series.md. Must match a key in _data/topics.yml exactly.
 series: "Series Name"
 
-# Link to the next chapter in a series (optional). Value is the filename, no date-prefixed
-# path and no extension. Verify with `make check-links`.
-next_post: 2026-09-09-some-later-post-slug
-
 # Date of a substantial rewrite (optional). Shown next to "Published" on the post, and puts
 # the post in a "Recently updated" line on the home page for 30 days.
 updated: 2026-09-29
@@ -46,7 +42,6 @@ Field-by-field:
 - `tags`: Array of tag names (e.g. `["API Resilience Patterns", "Code Patterns"]`); each tag becomes a `/topic/<slug>/` page.
 - `series`: Optional series/collection name; must match a key in `_data/topics.yml` exactly. Adds a collection link above the title and groups the post under a shared topic page. See [add-a-series.md](add-a-series.md).
 - `biblio`: Optional array of `{title, link}` objects, rendered as an "External sources" section. On a series page (see [add-a-series.md](add-a-series.md)) the `biblio` lists of all posts in that series are merged, de-duplicated and sorted by title into an "All sources in this series" section.
-- `next_post`: Optional post slug, shown as a "Next chapter" link at the end of the post. Verify with `make check-links`. The other posts of the series show up in the progress bar under the series title, no front matter needed.
 - `no_next`: Optional boolean; set on the last post of a finished series so it doesn't show "Next chapter: To be continued...".
 - `updated`: Optional date of a substantial rewrite. The post header shows "Updated: <date>" next to "Published", and the home page shows the most recently updated post (other than the latest post) in a "Recently updated" line under the Latest card, for 30 days after that date. The 30 days are counted when the site is built, so the line disappears on the first build after that.
 - `intro_truncatewords`: Optional override for how many words of the excerpt to show in post listings.

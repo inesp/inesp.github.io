@@ -59,7 +59,6 @@ GitHub Pages does NOT support the latest Ruby nor the latest Jekyll nor every Je
 ```bash
 make up          # Dev server with future posts, live reload
 make up-prod     # Production-like (no future posts)
-make check-links # Verify next_post series links point to real posts
 ```
 
 Site will be at http://localhost:4000

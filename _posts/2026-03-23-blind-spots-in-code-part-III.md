@@ -2,7 +2,6 @@
 series: Cognitive Biases in Code
 title: "Exhibit C: It'll Take Two Weeks, Tops"
 tags: ["Cognitive Biases in Code", "Engineering Research"]
-next_post: 2026-10-26-blind-spots-in-code-part-IV
 biblio:
   - title: "D. Kahneman & A. Tversky, Intuitive Prediction: Biases and Corrective Procedures, 1977"
     link: https://apps.dtic.mil/sti/pdfs/ADA047747.pdf

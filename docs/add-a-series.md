@@ -20,7 +20,7 @@ A "series" is just a group of posts that share a `series:` value in their front 
    tags: ["My New Series", "..."]
    ```
    The name has to match the `_data/topics.yml` key exactly (it's a hash lookup, not a slug match).
-5. The post page shows a small progress bar under the series title, with one bar per post in the series (by date). To also show a "Next chapter" link at the end of a post, add `next_post` to its front matter (the value is the filename without the date-prefixed path or extension, e.g. `2026-02-24-api-resilience-resumable-pagination`). Run `make check-links` to verify it points to a real post.
+5. Nothing else to link: each post shows a small progress bar under the series title (one bar per post in the series, by date) and a "Next chapter" link at the end to the next post in the series by date. The last post shows "To be continued..." until you set `no_next: true`.
 6. Check it on `/topic/<slugified-series-name>/` and on the homepage's "Selected writing" section (if you add it to the list in `_includes/selected_writing.html`).
 
 ## Worked example, start to finish
@@ -45,11 +45,10 @@ collection_tags:
 title: "My New Series, Part 1"
 series: "My New Series"
 tags: ["My New Series", "Some Other Tag"]
-next_post: 2026-10-01-my-new-series-part-2
 ---
 ```
 
-`_posts/2026-10-01-my-new-series-part-2.md` — the second post, pointing back:
+`_posts/2026-10-01-my-new-series-part-2.md` — the second post:
 
 ```yaml
 ---
@@ -59,4 +58,4 @@ tags: ["My New Series"]
 ---
 ```
 
-Then `make check-links` to confirm the `next_post` link points to a real post, and `make up` to look at `/topic/my-new-series/`.
+Then `make up` to look at `/topic/my-new-series/`.

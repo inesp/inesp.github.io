@@ -4,7 +4,6 @@ series: "The Algorithm Decided"
 reviewer: Yannick Kirschhoffer
 reviewer_url: https://alcibiade.org/
 tags: ["The Algorithm Decided"]
-next_post: 2026-11-03-algo-feedback-loops
 image: /assets/algorithm-decided/self-selection-loud-customers.png
 biblio:
   - link: https://ankursethi.com/blog/your-analytics-are-lying-to-you/
