@@ -16,7 +16,7 @@
         {%- if site.data.topics.collection_tags contains topic_name -%}
           {%- assign topic_data = site.data.topics[topic_name] -%}
           {%- assign topic_icon = topic_data.icon | default: "stack" -%}
-          <a href="/topic/{{ topic_name | slugify }}/" class="where-next-item{% if topic_name == page.tags %} is-current{% endif %}">{% include career_icon.html name=topic_icon %}{{ topic_data.display_title | default: topic_name }}</a>
+          <a href="/topic/{{ topic_name | slugify }}/" class="where-next-item{% if topic_name == page.tags or page.series == topic_name %} is-current{% endif %}">{% include career_icon.html name=topic_icon %}{{ topic_data.display_title | default: topic_name }}</a>
         {%- endif -%}
       {%- endfor -%}
     </div>
@@ -28,7 +28,7 @@
       {%- for topic in all_topics -%}
         {%- assign topic_name = topic[0] -%}
         {%- unless site.data.topics.collection_tags contains topic_name -%}
-          <a href="/topic/{{ topic_name | slugify }}/" class="badge bg-yellow-washed-out{% if topic_name == page.tags %} is-current{% endif %}">{{ topic_name }}</a>
+          <a href="/topic/{{ topic_name | slugify }}/" class="badge bg-yellow-washed-out{% if topic_name == page.tags or page.layout == "post" and page.tags contains topic_name %} is-current{% endif %}">{{ topic_name }}</a>
         {%- endunless -%}
       {%- endfor -%}
     </div>
