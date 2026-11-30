@@ -20,7 +20,7 @@ A "series" is just a group of posts that share a `series:` value in their front 
    tags: ["My New Series", "..."]
    ```
    The name has to match the `_data/topics.yml` key exactly (it's a hash lookup, not a slug match).
-5. To chain posts in reading order, add `prev_post`/`next_post` to each post's front matter (the value is the filename without the date-prefixed path or extension, e.g. `2026-02-24-api-resilience-resumable-pagination`). Run `make check-links` to verify the chain is correct and reciprocal.
+5. The post page shows a small progress bar under the series title, with one bar per post in the series (by date). To also show a "Next chapter" link at the end of a post, add `next_post` to its front matter (the value is the filename without the date-prefixed path or extension, e.g. `2026-02-24-api-resilience-resumable-pagination`). Run `make check-links` to verify it points to a real post.
 6. Check it on `/topic/<slugified-series-name>/` and on the homepage's "Selected writing" section (if you add it to the list in `_includes/selected_writing.html`).
 
 ## Worked example, start to finish
@@ -56,8 +56,7 @@ next_post: 2026-10-01-my-new-series-part-2
 title: "My New Series, Part 2"
 series: "My New Series"
 tags: ["My New Series"]
-prev_post: 2026-09-11-my-new-series-intro
 ---
 ```
 
-Then `make check-links` to confirm the `prev_post`/`next_post` pair is reciprocal, and `make up` to look at `/topic/my-new-series/`.
+Then `make check-links` to confirm the `next_post` link points to a real post, and `make up` to look at `/topic/my-new-series/`.

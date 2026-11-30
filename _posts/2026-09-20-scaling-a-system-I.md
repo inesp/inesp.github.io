@@ -2,7 +2,6 @@
 series: Scaling a System
 title: "Scaling a System, Part 1: The beginning"
 tags: ["Scaling a System", "System Design"]
-prev_post: 2026-09-17-system-design-vocabulary
 intro_truncatewords: 35
 biblio:
   - title: "Designing Data-Intensive Applications (Martin Kleppmann)"

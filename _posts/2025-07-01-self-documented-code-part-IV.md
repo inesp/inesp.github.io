@@ -2,7 +2,6 @@
 series: Self-Documenting Code
 title: "Concept 4: Embrace Copy-Paste"
 tags: ["Self-Documenting Code"]
-prev_post: 2025-05-09-self-documented-code-part-III
 ---
 
 **What's the point of documentation?** To help other people use _your_ code.

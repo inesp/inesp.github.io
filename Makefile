@@ -7,7 +7,7 @@ up-prod:
 upgrade:
 	bundle update
 
-check-links:  ## verify all prev_post/next_post series links point to real, reciprocal posts
+check-links:  ## verify all next_post series links point to real posts
 	ruby scripts/check_series_links.rb
 
 talk-pages:  ## regenerate talk/*.md from _data/talk_catalogue.yml (run after adding or renaming a talk)
