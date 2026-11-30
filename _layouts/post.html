@@ -51,15 +51,19 @@ layout: default
 
     {{ content }}
 
-    {% if page.next_post %}
-      {% assign next = site.posts | where_exp: "p", "p.path contains page.next_post" | first %}
+    {% if page.series %}
+      {% assign next = nil %}
+      {%- for p in series_posts -%}
+        {%- if p.url == page.url -%}{% assign next_index = forloop.index %}{%- endif -%}
+      {%- endfor -%}
+      {% assign next = series_posts[next_index] %}
       {% if next %}
       <h2>Next chapter</h2>
       <p>⏭️ <a href="{{ next.url | relative_url }}">{{ next.title }}</a></p>
-      {% endif %}
-    {% elsif page.series and page.no_next != true %}
+      {% elsif page.no_next != true %}
       <h2>Next chapter</h2>
       <p>⏭️ <em>To be continued...</em></p>
+      {% endif %}
     {% endif %}
 
     {%- include biblio.html -%}
