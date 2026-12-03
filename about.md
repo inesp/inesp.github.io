@@ -36,6 +36,13 @@ My software life, told as a timeline of firsts:
     </div>
   </div>
   <div class="career-item">
+    <div class="career-years"><svg class="career-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L14.6 8.6 L20.6 9.3 L16.1 13.4 L17.4 19.4 L12 16.3 L6.6 19.4 L7.9 13.4 L3.4 9.3 L9.4 8.6 Z" fill="none" stroke="#a855f7" stroke-width="2" stroke-linejoin="round"/></svg> 2027</div>
+    <div class="career-body">
+      <h3>First keynote</h3>
+      <p>Voxxed Days Zurich: "Code Runs the World, Biases Run Our Brains". <a href="/talk/code-runs-the-world/">About the talk.</a></p>
+    </div>
+  </div>
+  <div class="career-item">
     <div class="career-years"><svg class="career-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3" fill="none" stroke="#06bdad" stroke-width="2"/><path d="M12 8 V4.5" fill="none" stroke="#06bdad" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="3" r="1.5" fill="#06bdad"/><circle cx="9" cy="13.5" r="1.4" fill="#06bdad"/><circle cx="15" cy="13.5" r="1.4" fill="#06bdad"/></svg> 2026</div>
     <div class="career-body">
       <h3>First agents doing real work for me</h3>
