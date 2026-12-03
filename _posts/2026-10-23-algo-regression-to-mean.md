@@ -18,6 +18,10 @@ biblio:
     title: "Smith & Winkler (2006): The Optimizer's Curse: Skepticism and Postdecision Surprise in Decision Analysis"
   - link: https://knowledge.wharton.upenn.edu/article/open-sourcing-googles-hr-secrets/
     title: "Wharton: Open-sourcing Google's HR secrets (Laszlo Bock, Work Rules!)"
+  - link: https://intercept.com.br/2025/09/14/demissoes-no-itau-programa-que-vigia-funcionarios-foi-usado-sem-aviso-e-monitorava-teclado-cliques-e-navegacao/
+    title: "Intercept Brasil (2025): Demissões no Itaú: programa que vigia funcionários foi usado sem aviso e monitorava teclado, cliques e navegação"
+  - link: https://news.bloomberglaw.com/esg/itaus-work-from-home-layoffs-spark-debate-on-staff-surveillance
+    title: "Bloomberg Law (2025): Itau's Work-From-Home Layoffs Spark Debate on Staff Surveillance"
 ---
 
 After an uncommonly bad week/sprint... what is the best way to ensure the next week/sprint won't be this bad? **Let's have a retro. Or possibly: go yell at your developers, that also works amazingly.**
@@ -382,6 +386,8 @@ It promises to find your most productive people, it sets "objective" targets for
 - the tool marks you "idle" after 5 minutes without mouse movement, even while you're reading code or just thinking,
 - a dashboard ranks devs by commits per week, so one careful refactor scores worse than ten typo fixes,
 - your "productivity score" drops on the day you spent in meetings helping a junior.
+
+This is not hypothetical. **In 2025, Itaú, Brazil's largest bank, fired around 1,000 remote employees after monitoring software measured their mouse and keyboard time, clicks and video calls.** The bank says the employees had agreed to the monitoring, the union says nobody told them what was being measured.
 
 ![bossware-productivity-score](/assets/algorithm-decided/bossware-productivity-score.svg)
 
