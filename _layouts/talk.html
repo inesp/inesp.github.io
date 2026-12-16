@@ -124,10 +124,13 @@ related_posts is the two of them together, and feeds the reference list.{%- endc
     {%- endfor -%}
   {%- endunless -%}
 
-  {%- comment -%}The cover slide as the link, when assets/slides/<key>.jpg exists:
-  people remember the slide they just watched. Without a picture, a plain pill.{%- endcomment -%}
+  {%- comment -%}The cover slide as the link, when assets/slides/<deck-slug>.jpg exists
+  (make talk-pages fetches it): people remember the slide they just watched.
+  Named after the deck, so the picture always matches the link. Without a picture,
+  a plain pill.{%- endcomment -%}
   {%- if slides_link -%}
-    {%- assign cover_path = "/assets/slides/" | append: page.talk | append: ".jpg" -%}
+    {%- assign deck = slides_link | split: "?" | first | split: "/" | last -%}
+    {%- assign cover_path = "/assets/slides/" | append: deck | append: ".jpg" -%}
     {%- assign cover = site.static_files | where: "path", cover_path | first -%}
     {%- if cover -%}
   <a class="talk-cover" href="{{ slides_link }}" target="_blank">
