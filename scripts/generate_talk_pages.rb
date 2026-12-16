@@ -79,6 +79,8 @@ def page_fields(entry, delivery, slides_link, permalink)
     "talk" => entry["key"].to_s,
     "title" => present?(delivery && delivery["title"]) ? delivery["title"].to_s : entry["title"].to_s,
     "event" => delivery && delivery["conf"].to_s,
+    "event_flag" => delivery && present?(delivery["flag"]) ? delivery["flag"].to_s : nil,
+    "event_location" => delivery && present?(delivery["location"]) ? delivery["location"].to_s : nil,
     "event_link" => delivery && [delivery["details_link"], delivery["link"]].find { |link| present?(link) },
     "event_date" => delivery && delivery["date"].respond_to?(:strftime) ? delivery["date"].strftime("%b %-d, %Y") : nil,
     "slides_link" => present?(slides_link) ? slides_link.to_s : nil,

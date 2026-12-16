@@ -106,7 +106,9 @@ related_posts is the two of them together, and feeds the reference list.{%- endc
   conference schedule (details_link) when there is one, otherwise to the conference.{%- endcomment -%}
   {%- if page.event -%}
   <p class="talk-event text-muted">
+    {%- if page.event_flag -%}<img class="talk-flag" src="/assets/flags/{{ page.event_flag }}.svg" alt="" width="20" height="20">{%- endif -%}
     {%- if page.event_link -%}<a href="{{ page.event_link }}" target="_blank">{{ page.event }}</a>{%- else -%}{{ page.event }}{%- endif -%}
+    {%- if page.event_location %} &#183; {{ page.event_location }}{%- endif -%}
     {%- if page.event_date %} &#183; {{ page.event_date }}{%- endif -%}
   </p>
   {%- endif -%}

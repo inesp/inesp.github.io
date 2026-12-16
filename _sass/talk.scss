@@ -37,6 +37,13 @@
 /* Which conference this version is from, right under the title. */
 .talk-event {
   margin: -0.25rem 0 1.5rem;
+
+  .talk-flag {
+    width: 1.35em; // same size as on /talks/
+    height: auto;
+    vertical-align: -0.2em;
+    margin-right: 0.4em;
+  }
 }
 
 .talk-intro {
