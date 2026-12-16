@@ -98,7 +98,18 @@ related_posts is the two of them together, and feeds the reference list.{%- endc
   {%- endfor -%}
   {%- assign talk_biblio = talk_biblio | sort_natural: "title" -%}
 
+  {%- comment -%}Title, conference, date, deck and cover all come from this page's front
+  matter: scripts/generate_talk_pages.rb picks them (the newest version on the talk's own
+  page, that conference's version on /talk/<key>/<conference>/).{%- endcomment -%}
   <h2 class="talk-heading">{% include career_icon.html name="mic" %}{{ page.title }}</h2>
+  {%- comment -%}Where and when this version was given. The name links to the talk in the
+  conference schedule (details_link) when there is one, otherwise to the conference.{%- endcomment -%}
+  {%- if page.event -%}
+  <p class="talk-event text-muted">
+    {%- if page.event_link -%}<a href="{{ page.event_link }}" target="_blank">{{ page.event }}</a>{%- else -%}{{ page.event }}{%- endif -%}
+    {%- if page.event_date %} &#183; {{ page.event_date }}{%- endif -%}
+  </p>
+  {%- endif -%}
 
   <div class="talk-intro">
     {%- if talk.abstract -%}
@@ -108,41 +119,18 @@ related_posts is the two of them together, and feeds the reference list.{%- endc
     {%- endif -%}
   </div>
 
-  {%- comment -%}Slides: the catalogue's slides_link if I picked one, otherwise the newest
-  delivery of this talk in _data/talks.yml that has slides. Meetup decks are skipped,
-  they are usually a cut-down version.{%- endcomment -%}
-  {%- assign slides_link = talk.slides_link -%}
-  {%- unless slides_link -%}
-    {%- assign deliveries = site.data.talks | where: "talk", page.talk | sort: "date" | reverse -%}
-    {%- for delivery in deliveries -%}
-      {%- if delivery.slides_link and delivery.slides_link != "" -%}
-        {%- unless delivery.conf contains "Meetup" -%}
-          {%- assign slides_link = delivery.slides_link -%}
-          {%- break -%}
-        {%- endunless -%}
-      {%- endif -%}
-    {%- endfor -%}
-  {%- endunless -%}
-
-  {%- comment -%}The cover slide as the link, when assets/slides/<deck-slug>.jpg exists
-  (make talk-pages fetches it): people remember the slide they just watched.
-  Named after the deck, so the picture always matches the link. Without a picture,
-  a plain pill.{%- endcomment -%}
-  {%- if slides_link -%}
-    {%- assign deck = slides_link | split: "?" | first | split: "/" | last -%}
-    {%- assign cover_path = "/assets/slides/" | append: deck | append: ".jpg" -%}
-    {%- assign cover = site.static_files | where: "path", cover_path | first -%}
-    {%- if cover -%}
-  <a class="talk-cover" href="{{ slides_link }}" target="_blank">
-    <img src="{{ cover_path | relative_url }}" alt="Slides: {{ page.title | escape }}" width="400" height="225">
+  {%- comment -%}The cover slide as the link (page.image, also the link-preview picture):
+  people remember the slide they just watched. Without a picture, a plain pill.{%- endcomment -%}
+  {%- if page.slides_link -%}
+    {%- if page.image -%}
+  <a class="talk-cover" href="{{ page.slides_link }}" target="_blank">
+    <img src="{{ page.image | relative_url }}" alt="Slides: {{ page.title | escape }}" width="400" height="225">
     <span>See the slides</span>
   </a>
     {%- else -%}
-  <p class="talk-jump"><a href="{{ slides_link }}" target="_blank">Slides</a></p>
+  <p class="talk-jump"><a href="{{ page.slides_link }}" target="_blank">Slides</a></p>
     {%- endif -%}
   {%- endif -%}
-
-
 
   {%- if talk_biblio.size > 0 -%}
   <section class="talk-references" id="references">
