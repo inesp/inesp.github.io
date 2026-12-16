@@ -21,6 +21,14 @@
   slides_link:
   talk: deploy-impact
 
+- date: 2026-12-08
+  conf: Backend Meetup Slovenia
+  link: https://www.meetup.com/backend-meetup-slovenia/events/317655264/
+  flag: slovenia
+  location: Ljubljana, Slovenia
+  title: "Why a Slow API Is Worse Than a Dead One"
+  talk: api-resilience
+
 - conf: BuildStuff 2026
   link: https://buildstuff.events/
   date: 2026-12-02
