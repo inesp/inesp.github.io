@@ -16,7 +16,7 @@
     {%- endif -%}&nbsp;by {{ site.author }}</title>
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {%- seo title=false -%}
+  {%- include seo.html -%}
   {%- if page.noindex %}
   <meta name="robots" content="noindex">
   {%- endif %}

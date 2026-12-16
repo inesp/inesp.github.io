@@ -41,7 +41,6 @@ kramdown:
 plugins:
   - jekyll-feed
   - jekyll-sitemap
-  - jekyll-seo-tag
   - jemoji
 
 show_excerpts: true
