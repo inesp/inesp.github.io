@@ -1,14 +1,16 @@
 #!/usr/bin/env ruby
-# Downloads the cover slide of every talk into assets/slides/<key>.jpg, so the talk
-# page can show it (see _layouts/talk.html).
+# Downloads the cover slide of the deck each talk page links, into
+# assets/slides/<deck-slug>.jpg (the last part of the Speaker Deck URL), so the talk
+# page can show it (see _layouts/talk.html). Named after the deck, not the talk, so
+# the picture always belongs to the deck the page links.
 #
 # Which deck: the same rule the talk page uses. The catalogue's slides_link if the
 # talk has one, otherwise the newest delivery in _data/talks.yml that has slides,
 # skipping meetups.
 #
 # Only Speaker Deck links are fetched: their page names the cover in og:image.
-# A cover that already exists is left alone. To refresh one (say, a newer deck),
-# delete the file and run it again:  make talk-pages
+# A deck's cover is fetched once; a newer deck gets its own file. Run it with:
+#   make talk-pages
 
 require "yaml"
 require "date"
@@ -66,13 +68,15 @@ load_yaml(CATALOGUE).each do |talk|
   key = talk["key"].to_s
   next if key.empty?
 
-  target = File.join(COVER_DIR, "#{key}.jpg")
-  next if File.exist?(target)
-
   link = slides_link_for(talk, deliveries)
   next unless link
+
+  deck = link.chomp("/").split("/").last
+  target = File.join(COVER_DIR, "#{deck}.jpg")
+  next if File.exist?(target)
+
   unless link.include?("speakerdeck.com")
-    warn "#{key}: slides are not on Speaker Deck (#{link}), add assets/slides/#{key}.jpg by hand"
+    warn "#{key}: slides are not on Speaker Deck (#{link}), add assets/slides/#{deck}.jpg by hand"
     next
   end
 
@@ -81,7 +85,7 @@ load_yaml(CATALOGUE).each do |talk|
     raise "not a JPEG" unless image.b.start_with?(JPEG_MAGIC)
 
     File.binwrite(target, image)
-    puts "#{key}: cover saved to assets/slides/#{key}.jpg"
+    puts "#{key}: cover saved to assets/slides/#{deck}.jpg"
   rescue StandardError => error
     warn "#{key}: could not fetch the cover (#{error.message})"
   end
