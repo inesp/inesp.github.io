@@ -8,6 +8,8 @@
 #   abstract     optional longer text for the talk's own page (markdown)
 #   series       optional series name, as in _data/topics.yml
 #   post_slugs   optional list of post slugs
+#   slides_link  optional; without it the talk page links the newest non-meetup
+#                delivery in _data/talks.yml that has slides
 #
 # series + post_slugs are where the reference list comes from: every source cited
 # by any of that writing, deduplicated.
