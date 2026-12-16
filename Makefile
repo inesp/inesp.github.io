@@ -7,8 +7,9 @@ up-prod:
 upgrade:
 	bundle update
 
-talk-pages:  ## regenerate talk/*.md from _data/talk_catalogue.yml (run after adding or renaming a talk)
+talk-pages:  ## regenerate talk/*.md from _data/talk_catalogue.yml and fetch missing slide covers (run after adding or renaming a talk)
 	ruby scripts/generate_talk_pages.rb
+	ruby scripts/fetch_slide_covers.rb
 
 upgrade-ruby:
 	@echo "Fetching GitHub Pages Ruby version..."

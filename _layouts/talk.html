@@ -108,6 +108,39 @@ related_posts is the two of them together, and feeds the reference list.{%- endc
     {%- endif -%}
   </div>
 
+  {%- comment -%}Slides: the catalogue's slides_link if I picked one, otherwise the newest
+  delivery of this talk in _data/talks.yml that has slides. Meetup decks are skipped,
+  they are usually a cut-down version.{%- endcomment -%}
+  {%- assign slides_link = talk.slides_link -%}
+  {%- unless slides_link -%}
+    {%- assign deliveries = site.data.talks | where: "talk", page.talk | sort: "date" | reverse -%}
+    {%- for delivery in deliveries -%}
+      {%- if delivery.slides_link and delivery.slides_link != "" -%}
+        {%- unless delivery.conf contains "Meetup" -%}
+          {%- assign slides_link = delivery.slides_link -%}
+          {%- break -%}
+        {%- endunless -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endunless -%}
+
+  {%- comment -%}The cover slide as the link, when assets/slides/<key>.jpg exists:
+  people remember the slide they just watched. Without a picture, a plain pill.{%- endcomment -%}
+  {%- if slides_link -%}
+    {%- assign cover_path = "/assets/slides/" | append: page.talk | append: ".jpg" -%}
+    {%- assign cover = site.static_files | where: "path", cover_path | first -%}
+    {%- if cover -%}
+  <a class="talk-cover" href="{{ slides_link }}" target="_blank">
+    <img src="{{ cover_path | relative_url }}" alt="Slides: {{ page.title | escape }}" width="400" height="225">
+    <span>See the slides</span>
+  </a>
+    {%- else -%}
+  <p class="talk-jump"><a href="{{ slides_link }}" target="_blank">Slides</a></p>
+    {%- endif -%}
+  {%- endif -%}
+
+
+
   {%- if talk_biblio.size > 0 -%}
   <section class="talk-references" id="references">
     <h2>References for this talk 📚</h2>
