@@ -134,6 +134,8 @@ Most of the participants (72 of the 106) were professional software developers, 
 
 **Half of the developers got the edge-case file first and the `switch` file last, the other half got it the other way around.**
 
+![Two versions of the same PR: in PR 1 the edge-case bug (A) is in the first file and the missing break (B) in the last; in PR 2 the two files are swapped](/assets/bias/file-position-two-prs.svg)
+
 When the edge-case bug was in the first file, it was found by 61% of developers. When it was in the last file, only 36% found it.
 When the break-bug was in the first file, 52% of devs found it. When it was in the last file, only 43% did.
 
@@ -143,7 +145,7 @@ When the break-bug was in the first file, 52% of devs found it. When it was in t
 | `switch` file first, edge-case file last | **18 (36%)**        | 32                   | **26 (52%)**          | 24                     |
 {:.first-column}
 
-![Who found the bug? File shown first vs. last](/assets/bias/file-position-bug-found.svg)
+![Bug found in first file vs last file: the edge-case bug (A) and the missing break (B)](/assets/bias/file-position-bug-found.svg)
 
 This tells us 2 things: 
 - **Yes, the file position does matter.** Apparently bugs in later files have a higher chance of staying undetected.
