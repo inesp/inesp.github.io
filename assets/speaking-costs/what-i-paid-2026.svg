@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 90" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="520" height="90" fill="#fff"/>
+  <text x="10.0" y="15.0" font-size="13" fill="#212529" font-weight="bold">2026: I paid €1,897 for 7 conferences</text>
+  <!-- One bar, only my money, split by what it bought; same scale in both years -->
+  <rect x="10.0" y="28.0" width="183.1" height="34.0" rx="2" fill="#35b0e8"/>
+  <text x="102.3" y="50.0" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">€742</text>
+  <text x="102.3" y="79.0" font-size="12" fill="#212529" text-anchor="middle">hotels</text>
+  <rect x="194.6" y="28.0" width="273.0" height="34.0" rx="2" fill="#ff7898"/>
+  <text x="331.8" y="50.0" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">€1,104</text>
+  <text x="331.8" y="79.0" font-size="12" fill="#212529" text-anchor="middle">flights</text>
+  <rect x="469.1" y="28.0" width="10.9" height="34.0" rx="2" fill="#ffcf65"/>
+  <text x="481.5" y="79.0" font-size="12" fill="#212529" text-anchor="end">other €50</text>
+</svg>
