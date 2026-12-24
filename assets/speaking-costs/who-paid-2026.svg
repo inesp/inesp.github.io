@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 248" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="520" height="248" fill="#fff"/>
+  <text x="10.0" y="15.0" font-size="13" fill="#212529" font-weight="bold">2026: who paid for each trip</text>
+  <!-- Legend -->
+  <rect x="10.0" y="26.0" width="10.0" height="10.0" rx="2" fill="#35b0e8"/>
+  <text x="24.0" y="35.0" font-size="11" fill="#212529">organizers</text>
+  <rect x="106.0" y="26.0" width="10.0" height="10.0" rx="2" fill="#ff7898"/>
+  <text x="120.0" y="35.0" font-size="11" fill="#212529">me</text>
+  <!-- Grid lines, same scale in both years -->
+  <line x1="46" y1="222.0" x2="510" y2="222.0" stroke="#dadada" stroke-width="0.5"/>
+  <text x="40.0" y="226.0" font-size="10" fill="#6c757d" text-anchor="end">€0</text>
+  <line x1="46" y1="183.4" x2="510" y2="183.4" stroke="#dadada" stroke-width="0.5"/>
+  <text x="40.0" y="187.4" font-size="10" fill="#6c757d" text-anchor="end">€250</text>
+  <line x1="46" y1="144.9" x2="510" y2="144.9" stroke="#dadada" stroke-width="0.5"/>
+  <text x="40.0" y="148.9" font-size="10" fill="#6c757d" text-anchor="end">€500</text>
+  <line x1="46" y1="106.3" x2="510" y2="106.3" stroke="#dadada" stroke-width="0.5"/>
+  <text x="40.0" y="110.3" font-size="10" fill="#6c757d" text-anchor="end">€750</text>
+  <line x1="46" y1="67.7" x2="510" y2="67.7" stroke="#dadada" stroke-width="0.5"/>
+  <text x="40.0" y="71.7" font-size="10" fill="#6c757d" text-anchor="end">€1,000</text>
+  <!-- One bar per trip, cheapest to dearest -->
+  <rect x="57.1" y="180.9" width="44.0" height="41.1" rx="2" fill="#ff7898"/>
+  <rect x="123.4" y="168.0" width="44.0" height="54.0" rx="2" fill="#35b0e8"/>
+  <text x="145.4" y="199.0" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">100%</text>
+  <rect x="189.7" y="141.0" width="44.0" height="81.0" rx="2" fill="#ff7898"/>
+  <rect x="256.0" y="121.7" width="44.0" height="100.3" rx="2" fill="#35b0e8"/>
+  <rect x="256.0" y="117.2" width="44.0" height="3.5" rx="2" fill="#ff7898"/>
+  <text x="278.0" y="175.9" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">97%</text>
+  <rect x="322.3" y="129.4" width="44.0" height="92.6" rx="2" fill="#35b0e8"/>
+  <rect x="322.3" y="89.7" width="44.0" height="38.8" rx="2" fill="#ff7898"/>
+  <text x="344.3" y="179.7" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">70%</text>
+  <rect x="388.6" y="144.9" width="44.0" height="77.1" rx="2" fill="#35b0e8"/>
+  <rect x="388.6" y="82.0" width="44.0" height="61.9" rx="2" fill="#ff7898"/>
+  <text x="410.6" y="187.4" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">55%</text>
+  <rect x="454.9" y="129.4" width="44.0" height="92.6" rx="2" fill="#35b0e8"/>
+  <rect x="454.9" y="62.1" width="44.0" height="66.3" rx="2" fill="#ff7898"/>
+  <text x="476.9" y="179.7" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">58%</text>
+  <text x="278.0" y="240.0" font-size="11" fill="#6c757d" text-anchor="middle">7 trips, from the cheapest to the most expensive</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 104" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="104" fill="#fff"/>
+  <!-- A page of text: 1,000 words -->
+  <rect x="42" y="10" width="46" height="58" rx="4" fill="#06bdad"/>
+  <line x1="50" y1="21" x2="80" y2="21" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <line x1="50" y1="30" x2="80" y2="30" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <line x1="50" y1="39" x2="74" y2="39" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <line x1="50" y1="48" x2="80" y2="48" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <line x1="50" y1="57" x2="66" y2="57" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <text x="65" y="92" font-size="14" font-weight="bold" fill="#212529" text-anchor="middle">1,000 written words</text>
+  <text x="130" y="48" font-size="26" font-weight="bold" fill="#6c757d" text-anchor="middle">=</text>
+  <!-- Three full hours and a half -->
+  <circle cx="186" cy="39" r="23" fill="#ff7898"/>
+  <path d="M186,24 L186,39 L195,44" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="242" cy="39" r="23" fill="#ff7898"/>
+  <path d="M242,24 L242,39 L251,44" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="298" cy="39" r="23" fill="#ff7898"/>
+  <path d="M298,24 L298,39 L307,44" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="354" cy="39" r="23" fill="#ffe6e6"/>
+  <path d="M354,16 A23,23 0 0 1 354,62 Z" fill="#ff7898"/>
+  <path d="M354,24 L354,54" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <text x="270" y="92" font-size="14" font-weight="bold" fill="#212529" text-anchor="middle">3.5 hours</text>
+</svg>

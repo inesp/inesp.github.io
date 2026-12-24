@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 196" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="520" height="196" fill="#fff"/>
+  <text x="10.0" y="15" font-size="13" fill="#212529" font-weight="bold">How much is your time worth?</text>
+  <!-- What the same hours are worth at three hourly rates -->
+  <text x="93.3" y="42" font-size="12" fill="#6c757d" text-anchor="middle">at €10/h</text>
+  <text x="93.3" y="64" font-size="20" fill="#212529" font-weight="bold" text-anchor="middle">€765</text>
+  <text x="260.0" y="42" font-size="12" fill="#6c757d" text-anchor="middle">at €20/h</text>
+  <text x="260.0" y="64" font-size="20" fill="#212529" font-weight="bold" text-anchor="middle">€1,530</text>
+  <text x="426.7" y="42" font-size="12" fill="#6c757d" text-anchor="middle">at €40/h</text>
+  <text x="426.7" y="64" font-size="20" fill="#212529" font-weight="bold" text-anchor="middle">€3,060</text>
+  <!-- Bracket: the prices are for the whole bar -->
+  <path d="M10,106 v-8 H508.5 v8" fill="none" stroke="#6c757d" stroke-width="1.5"/>
+  <rect x="84" y="88" width="352" height="20" fill="#fff"/>
+  <text x="260.0" y="103" font-size="14" fill="#212529" font-weight="bold" text-anchor="middle">76.5 hours = 1.7h for every minute on stage</text>
+  <!-- One bar, split by what the hours went into -->
+  <rect x="10.0" y="112" width="227.3" height="34" rx="2" fill="#35b0e8"/>
+  <text x="124.4" y="134" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">35h</text>
+  <text x="124.4" y="163" font-size="12" fill="#212529" text-anchor="middle">blog posts</text>
+  <rect x="238.8" y="112" width="116.1" height="34" rx="2" fill="#ff7898"/>
+  <text x="297.6" y="134" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">18h</text>
+  <text x="297.6" y="163" font-size="12" fill="#212529" text-anchor="middle">script</text>
+  <rect x="356.4" y="112" width="96.5" height="34" rx="2" fill="#06bdad"/>
+  <text x="405.4" y="134" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">15h</text>
+  <text x="405.4" y="163" font-size="12" fill="#212529" text-anchor="middle">slides</text>
+  <rect x="454.4" y="112" width="37.7" height="34" rx="2" fill="#ffcf65"/>
+  <text x="474.1" y="134" font-size="13" fill="#212529" font-weight="bold" text-anchor="middle">6h</text>
+  <text x="489.7" y="163" font-size="12" fill="#212529" text-anchor="end">rehearsing</text>
+  <rect x="493.7" y="112" width="14.8" height="34" rx="2" fill="#4a9c6d"/>
+  <line x1="501.8" y1="148" x2="501.8" y2="172" stroke="#6c757d"/>
+  <text x="510.0" y="186" font-size="12" fill="#212529" text-anchor="end">applying 2.5h</text>
+</svg>

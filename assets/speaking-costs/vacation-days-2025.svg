@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 80" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="520" height="80" fill="#fff"/>
+  <text x="10.0" y="15.0" font-size="13" fill="#212529" font-weight="bold">2025: 11 vacation days</text>
+  <!-- One square per day, five to a working week -->
+  <rect x="10.0" y="28.0" width="13.0" height="26.0" rx="2" fill="#06bdad"/>
+  <rect x="25.0" y="28.0" width="13.0" height="26.0" rx="2" fill="#06bdad"/>
+  <rect x="40.0" y="28.0" width="13.0" height="26.0" rx="2" fill="#06bdad"/>
+  <rect x="55.0" y="28.0" width="13.0" height="26.0" rx="2" fill="#06bdad"/>
+  <rect x="70.0" y="28.0" width="13.0" height="26.0" rx="2" fill="#06bdad"/>
+  <rect x="94.0" y="28.0" width="13.0" height="26.0" rx="2" fill="#06bdad"/>
+  <rect x="109.0" y="28.0" width="13.0" height="26.0" rx="2" fill="#06bdad"/>
+  <rect x="124.0" y="28.0" width="13.0" height="26.0" rx="2" fill="#06bdad"/>
+  <rect x="139.0" y="28.0" width="13.0" height="26.0" rx="2" fill="#06bdad"/>
+  <rect x="154.0" y="28.0" width="13.0" height="26.0" rx="2" fill="#06bdad"/>
+  <rect x="178.0" y="28.0" width="13.0" height="26.0" rx="2" fill="#06bdad"/>
+  <text x="46.5" y="70.0" font-size="11" fill="#6c757d" text-anchor="middle">week 1</text>
+  <text x="130.5" y="70.0" font-size="11" fill="#6c757d" text-anchor="middle">week 2</text>
+  <text x="184.5" y="70.0" font-size="11" fill="#6c757d" text-anchor="middle">and a day</text>
+</svg>
