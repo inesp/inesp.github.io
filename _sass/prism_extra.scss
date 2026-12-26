@@ -12,6 +12,8 @@ pre[class*="language-"] {
 
 // Inline code
 code:not([class*="language-"]) {
+  font-family: monospace, monospace; // doubled on purpose: stops browsers from shrinking monospace text
+  font-size: 1em;
   text-shadow: none;
   background: $color-gray-lightest;
   border: 1px solid $color-gray;

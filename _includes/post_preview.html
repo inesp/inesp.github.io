@@ -1,0 +1,19 @@
+{%- comment -%}
+  A preview box for another post. Put it on its own line.
+  Usage: {% raw %}{% include post_preview.html slug="ten-what-is-an-ack" %}{% endraw %}
+  Shows the post's cover picture (its `image`), if it has one. Add cover=false to hide it.
+{%- endcomment -%}
+{%- assign preview = nil -%}
+{%- for p in site.posts -%}
+  {%- if p.slug == include.slug -%}{%- assign preview = p -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- if preview -%}
+<div class="post-preview"><a class="post-preview-link" href="{{ preview.url | relative_url }}">
+{% if preview.image and include.cover != false %}<img class="post-preview-cover" src="{{ preview.image | relative_url }}" alt="" loading="lazy">{% endif %}
+<span class="post-preview-text">
+<span class="post-preview-top"><span class="post-preview-label">Read more</span>{% if preview.series %}<span class="text-muted">{{ site.data.topics[preview.series].display_title | default: preview.series }}</span>{% endif %}</span>
+<span class="post-preview-title">{{ preview.title }}</span>
+<span class="post-preview-teaser">{{ preview.excerpt | strip_html | strip_newlines | truncatewords: 30 }}</span>
+</span>
+</a></div>
+{%- endif -%}

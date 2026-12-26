@@ -16,7 +16,7 @@ Celery never retries your tasks, unless you tell it to. Here is how you can tell
 
 There are a few basic terms and procedures that you need to know about Celery, to understand this article. All of them can be found here:
 
-[Celery: A few gotchas explained]({% post_url 2020-10-28-celery-explained %})
+{% include post_preview.html slug="celery-explained" %}
 
 
 ## All available settings
