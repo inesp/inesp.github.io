@@ -17,7 +17,8 @@ Here's the excerpt from my `.gitconfig` file:
 ```
 (works on my machine 😅)
 
-#### Step by step explanation:
+
+## Step by step explanation:
 
 1. `git add .` - add all changed files
 2. `git commit -m wip --allow-empty` - create a commit with the message "wip" (work in progress), allow empty is added, because sometimes I am in the middle of some work, other times I am not
@@ -29,5 +30,17 @@ Here's the excerpt from my `.gitconfig` file:
 8. `git reset HEAD~1` - remove the temporary commit you made in step 2
 9. 🎉
 
+## Branch-name agnosic
+
+Sometimes the main branch isn't called `master` but `main` or `develop` or something entirely different.
+
+We can replace the hardcoded branch name with `origin/HEAD`, which gets set by `git clone`. 
+
+```bash
+[alias]
+  rebaseToMain = "!f() { m=$(git symbolic-ref refs/remotes/origin/HEAD) && m=${m#refs/remotes/origin/} && git add . && git commit -m wip --allow-empty && git co $m && git pull && git reset --hard origin/$m && git co - && git rebase -i --autosquash $m && git reset HEAD~1; }; f"
+```
+
+## Conclusion
 
 Now I can be in the middle of a taking apart the whole application and can still `rebase` to `master` quickly and nonchalantly.

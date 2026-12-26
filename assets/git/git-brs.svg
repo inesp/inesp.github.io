@@ -1,0 +1,57 @@
+<svg viewBox="0 0 595 210" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="595" height="210" fill="#fff"/>
+
+  <!-- Yellow band -->
+  <rect x="0" y="0" width="595" height="210" fill="#fff283"/>
+
+  <!-- Black card -->
+  <rect x="16" y="16" width="563" height="178" fill="#000000" rx="10"/>
+
+  <!-- Header: star, title, line -->
+  <path d="M38 28 Q39.2 33.8 45 35 Q39.2 36.2 38 42 Q36.8 36.2 31 35 Q36.8 33.8 38 28 Z" fill="#ffde59"/>
+  <text x="563" y="39" font-size="12" fill="#fff" text-anchor="end">git brs</text>
+  <line x1="32" y1="52" x2="563" y2="52" stroke="#fff" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5">
+
+  <!-- Command -->
+  <text x="32.0" y="72" fill="#ffed50" textLength="56.9" font-weight="bold">$ git brs</text>
+
+  <!-- Output -->
+  <text x="32.0" y="90" fill="#dadada" textLength="31.6">ahead</text>
+  <text x="76.2" y="90" fill="#dadada" textLength="37.9">behind</text>
+  <text x="126.8" y="90" fill="#dadada" textLength="37.9">branch</text>
+  <text x="253.2" y="90" fill="#dadada" textLength="63.2">lastcommit</text>
+  <text x="354.3" y="90" fill="#dadada" textLength="44.2">message</text>
+  <text x="525.0" y="90" fill="#dadada" textLength="37.9">author</text>
+  <text x="32.0" y="108" fill="#f0f0f0" textLength="6.3">0</text>
+  <text x="76.2" y="108" fill="#f0f0f0" textLength="6.3">0</text>
+  <text x="126.8" y="108" fill="#ffcf65" textLength="44.2">*master</text>
+  <text x="253.2" y="108" fill="#06bdad" textLength="88.5">20 minutes ago</text>
+  <text x="354.3" y="108" fill="#35b0e8" textLength="139.0">Fix the login redirect</text>
+  <text x="525.0" y="108" fill="#da4ada" textLength="25.3">ines</text>
+  <text x="32.0" y="126" fill="#f0f0f0" textLength="6.3">3</text>
+  <text x="76.2" y="126" fill="#f0f0f0" textLength="6.3">0</text>
+  <text x="133.1" y="126" fill="#ffcf65" textLength="101.1">feature-JIRA5678</text>
+  <text x="253.2" y="126" fill="#06bdad" textLength="69.5">2 hours ago</text>
+  <text x="354.3" y="126" fill="#35b0e8" textLength="158.0">Add retries to the import</text>
+  <text x="525.0" y="126" fill="#da4ada" textLength="25.3">ines</text>
+  <text x="32.0" y="144" fill="#f0f0f0" textLength="6.3">1</text>
+  <text x="76.2" y="144" fill="#f0f0f0" textLength="6.3">4</text>
+  <text x="133.1" y="144" fill="#ffcf65" textLength="94.8">feature-JIRA123</text>
+  <text x="253.2" y="144" fill="#06bdad" textLength="63.2">2 days ago</text>
+  <text x="354.3" y="144" fill="#35b0e8" textLength="151.7">Validate email addresses</text>
+  <text x="525.0" y="144" fill="#da4ada" textLength="25.3">ines</text>
+  <text x="32.0" y="162" fill="#f0f0f0" textLength="6.3">7</text>
+  <text x="76.2" y="162" fill="#f0f0f0" textLength="12.6">12</text>
+  <text x="133.1" y="162" fill="#ffcf65" textLength="94.8">poc-clouds-blue</text>
+  <text x="253.2" y="162" fill="#06bdad" textLength="63.2">8 days ago</text>
+  <text x="354.3" y="162" fill="#35b0e8" textLength="120.1">Try out blue clouds</text>
+  <text x="525.0" y="162" fill="#da4ada" textLength="25.3">ines</text>
+  <text x="32.0" y="180" fill="#f0f0f0" textLength="6.3">2</text>
+  <text x="76.2" y="180" fill="#f0f0f0" textLength="12.6">45</text>
+  <text x="133.1" y="180" fill="#ffcf65" textLength="94.8">poc-light-green</text>
+  <text x="253.2" y="180" fill="#06bdad" textLength="69.5">5 weeks ago</text>
+  <text x="354.3" y="180" fill="#35b0e8" textLength="19.0">wip</text>
+  <text x="525.0" y="180" fill="#da4ada" textLength="25.3">ines</text>
+  </g>
+</svg>

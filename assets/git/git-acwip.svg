@@ -1,0 +1,46 @@
+<svg viewBox="0 0 640 278" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="640" height="278" fill="#fff"/>
+
+  <!-- Yellow band -->
+  <rect x="0" y="0" width="640" height="278" fill="#fff283"/>
+
+  <!-- Black card -->
+  <rect x="16" y="16" width="608" height="246" fill="#000000" rx="10"/>
+
+  <!-- Header: star, title, line -->
+  <path d="M38 28 Q39.2 33.8 45 35 Q39.2 36.2 38 42 Q36.8 36.2 31 35 Q36.8 33.8 38 28 Z" fill="#ffde59"/>
+  <text x="608" y="39" font-size="12" fill="#fff" text-anchor="end">git acwip + git ro</text>
+  <line x1="32" y1="52" x2="608" y2="52" stroke="#fff" stroke-width="1.5"/>
+
+  <!-- Lane: my_branch -->
+  <text x="32" y="79" font-size="11" fill="#fff" font-weight="bold">my_branch</text>
+  <rect x="32.75" y="92.75" width="118.5" height="38.5" rx="4" fill="none" stroke="#ff7898" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="92.0" y="109" font-size="11" fill="#fff" font-weight="bold" text-anchor="middle">my changes</text>
+  <text x="92.0" y="123" font-size="9" fill="#fff" text-anchor="middle">not committed</text>
+  <line x1="158" y1="112" x2="211" y2="112" stroke="#fff" stroke-width="1.5"/>
+  <polygon points="216,112 209,108 209,116" fill="#fff"/>
+  <text x="187.0" y="104" font-size="10" fill="#ffde59" font-weight="bold" text-anchor="middle">git acwip</text>
+  <rect x="222" y="92" width="196" height="40" fill="#fd456f" rx="4"/>
+  <text x="320.0" y="109" font-size="11" fill="#fff" font-weight="bold" text-anchor="middle">wip</text>
+  <text x="320.0" y="123" font-size="9" fill="#fff" text-anchor="middle">a commit with my changes</text>
+  <line x1="424" y1="112" x2="477" y2="112" stroke="#fff" stroke-width="1.5"/>
+  <polygon points="482,112 475,108 475,116" fill="#fff"/>
+  <text x="453.0" y="104" font-size="10" fill="#ffde59" font-weight="bold" text-anchor="middle">git ro</text>
+  <rect x="488.75" y="92.75" width="118.5" height="38.5" rx="4" fill="none" stroke="#ff7898" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="548.0" y="109" font-size="11" fill="#fff" font-weight="bold" text-anchor="middle">my changes</text>
+  <text x="548.0" y="123" font-size="9" fill="#fff" text-anchor="middle">not committed</text>
+
+  <!-- Lane: other_branch -->
+  <text x="32" y="224" font-size="11" fill="#fff" font-weight="bold">other_branch</text>
+  <rect x="242" y="200" width="156" height="40" fill="#35b0e8" rx="4"/>
+  <text x="320.0" y="217" font-size="11" fill="#fff" font-weight="bold" text-anchor="middle">other work</text>
+  <text x="320.0" y="231" font-size="9" fill="#fff" text-anchor="middle">a review, an urgent fix...</text>
+
+  <!-- Switch there and back -->
+  <line x1="262" y1="136" x2="262" y2="191" stroke="#fff" stroke-width="1.5"/>
+  <polygon points="262,196 258,189 266,189" fill="#fff"/>
+  <text x="254" y="169" font-size="10" fill="#ffde59" font-weight="bold" text-anchor="end">git co other_branch</text>
+  <line x1="378" y1="196" x2="378" y2="141" stroke="#fff" stroke-width="1.5"/>
+  <polygon points="378,136 374,143 382,143" fill="#fff"/>
+  <text x="386" y="169" font-size="10" fill="#ffde59" font-weight="bold">git co my_branch</text>
+</svg>

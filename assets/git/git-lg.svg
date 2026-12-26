@@ -1,0 +1,96 @@
+<svg viewBox="0 0 658 336" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="658" height="336" fill="#fff"/>
+
+  <!-- Yellow band -->
+  <rect x="0" y="0" width="658" height="336" fill="#fff283"/>
+
+  <!-- Black card -->
+  <rect x="16" y="16" width="626" height="304" fill="#000000" rx="10"/>
+
+  <!-- Header: star, title, line -->
+  <path d="M38 28 Q39.2 33.8 45 35 Q39.2 36.2 38 42 Q36.8 36.2 31 35 Q36.8 33.8 38 28 Z" fill="#ffde59"/>
+  <text x="626" y="39" font-size="12" fill="#fff" text-anchor="end">git lg</text>
+  <line x1="32" y1="52" x2="626" y2="52" stroke="#fff" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5">
+
+  <!-- Command -->
+  <text x="32.0" y="72" fill="#ffed50" textLength="50.6" font-weight="bold">$ git lg</text>
+
+  <!-- Output -->
+  <text x="32.0" y="90" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="57.3" y="90" fill="#ff7898" textLength="44.2">2d71cdc</text>
+  <text x="107.8" y="90" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="120.5" y="90" fill="#ffcf65" textLength="101.1">(HEAD -&gt; master)</text>
+  <text x="227.9" y="90" fill="#f0f0f0" textLength="214.9">Merge branch 'post-git-cheatsheet'</text>
+  <text x="449.1" y="90" fill="#06bdad" textLength="101.1">(20 minutes ago)</text>
+  <text x="556.6" y="90" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="108" fill="#ff7898" textLength="6.3">|</text>
+  <text x="38.3" y="108" fill="#06bdad" textLength="6.3">\</text>
+  <text x="32.0" y="126" fill="#ff7898" textLength="6.3">|</text>
+  <text x="44.6" y="126" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="57.3" y="126" fill="#ff7898" textLength="44.2">fa155bd</text>
+  <text x="107.8" y="126" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="120.5" y="126" fill="#ffcf65" textLength="132.7">(post-git-cheatsheet)</text>
+  <text x="259.5" y="126" fill="#f0f0f0" textLength="132.7">Start git-cheat-sheet</text>
+  <text x="398.6" y="126" fill="#06bdad" textLength="101.1">(22 minutes ago)</text>
+  <text x="506.0" y="126" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="144" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="144" fill="#06bdad" textLength="6.3">|</text>
+  <text x="57.3" y="144" fill="#ff7898" textLength="44.2">cc24745</text>
+  <text x="107.8" y="144" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="120.5" y="144" fill="#f0f0f0" textLength="139.0">Lower the font in code</text>
+  <text x="265.8" y="144" fill="#06bdad" textLength="101.1">(23 minutes ago)</text>
+  <text x="373.3" y="144" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="162" fill="#ff7898" textLength="6.3">|</text>
+  <text x="38.3" y="162" fill="#06bdad" textLength="6.3">/</text>
+  <text x="32.0" y="180" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="180" fill="#ff7898" textLength="44.2">fa7c303</text>
+  <text x="95.2" y="180" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="180" fill="#ffcf65" textLength="177.0">(origin/master, origin/HEAD)</text>
+  <text x="291.1" y="180" fill="#f0f0f0" textLength="195.9">Increase spacing around headers</text>
+  <text x="493.4" y="180" fill="#06bdad" textLength="88.5">(15 hours ago)</text>
+  <text x="588.2" y="180" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="198" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="198" fill="#ff7898" textLength="44.2">d4d7f4c</text>
+  <text x="95.2" y="198" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="198" fill="#f0f0f0" textLength="63.2">Add biblio</text>
+  <text x="177.4" y="198" fill="#06bdad" textLength="88.5">(25 hours ago)</text>
+  <text x="272.2" y="198" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="216" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="216" fill="#ff7898" textLength="44.2">fd4950e</text>
+  <text x="95.2" y="216" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="216" fill="#f0f0f0" textLength="56.9">Fix typos</text>
+  <text x="171.0" y="216" fill="#06bdad" textLength="75.8">(2 days ago)</text>
+  <text x="253.2" y="216" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="234" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="234" fill="#ff7898" textLength="44.2">f5577db</text>
+  <text x="95.2" y="234" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="234" fill="#f0f0f0" textLength="132.7">Change Synonyms title</text>
+  <text x="246.9" y="234" fill="#06bdad" textLength="75.8">(2 days ago)</text>
+  <text x="329.0" y="234" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="252" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="252" fill="#ff7898" textLength="44.2">e99fb36</text>
+  <text x="95.2" y="252" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="252" fill="#f0f0f0" textLength="145.4">Add post about synonyms</text>
+  <text x="259.5" y="252" fill="#06bdad" textLength="75.8">(2 days ago)</text>
+  <text x="341.7" y="252" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="270" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="270" fill="#ff7898" textLength="44.2">6e8cdcd</text>
+  <text x="95.2" y="270" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="270" fill="#f0f0f0" textLength="75.8">Fix spelling</text>
+  <text x="190.0" y="270" fill="#06bdad" textLength="75.8">(3 days ago)</text>
+  <text x="272.2" y="270" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="288" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="288" fill="#ff7898" textLength="44.2">6421cae</text>
+  <text x="95.2" y="288" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="288" fill="#f0f0f0" textLength="120.1">Finish scaling post</text>
+  <text x="234.2" y="288" fill="#06bdad" textLength="75.8">(4 days ago)</text>
+  <text x="316.4" y="288" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="306" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="306" fill="#ff7898" textLength="44.2">1f439cc</text>
+  <text x="95.2" y="306" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="306" fill="#f0f0f0" textLength="145.4">Add horizontal sharding</text>
+  <text x="259.5" y="306" fill="#06bdad" textLength="75.8">(6 days ago)</text>
+  <text x="341.7" y="306" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  </g>
+</svg>

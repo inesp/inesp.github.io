@@ -1,0 +1,36 @@
+<svg viewBox="0 0 640 236" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="640" height="236" fill="#fff"/>
+
+  <!-- Yellow band -->
+  <rect x="0" y="0" width="640" height="236" fill="#fff283"/>
+
+  <!-- Black card -->
+  <rect x="16" y="16" width="608" height="204" fill="#000000" rx="10"/>
+
+  <!-- Header: star, title, line -->
+  <path d="M38 28 Q39.2 33.8 45 35 Q39.2 36.2 38 42 Q36.8 36.2 31 35 Q36.8 33.8 38 28 Z" fill="#ffde59"/>
+  <text x="608" y="39" font-size="12" fill="#fff" text-anchor="end">git cog 5678</text>
+  <line x1="32" y1="52" x2="608" y2="52" stroke="#fff" stroke-width="1.5"/>
+
+  <!-- My branches, the match is highlighted -->
+  <text x="32" y="79" font-size="11" fill="#ffde59" font-weight="bold">my branches</text>
+  <text x="54.0" y="104" font-size="12" fill="#f0f0f0" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" textLength="108.5">feature-JIRA123</text>
+  <rect x="32" y="112" width="196" height="23" fill="#fd456f" rx="4"/>
+  <rect x="138.8" y="116" width="32.9" height="16" fill="#ffde59" rx="2"/>
+  <text x="54.0" y="128" font-size="12" fill="#fff" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" textLength="86.8" font-weight="bold">feature-JIRA</text>
+  <text x="140.8" y="128" font-size="12" fill="#212529" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" textLength="28.9" font-weight="bold">5678</text>
+  <text x="54.0" y="152" font-size="12" fill="#f0f0f0" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" textLength="108.5">poc-clouds-blue</text>
+  <text x="54.0" y="176" font-size="12" fill="#f0f0f0" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" textLength="108.5">poc-light-green</text>
+  <text x="54.0" y="200" font-size="12" fill="#f0f0f0" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" textLength="43.4">master</text>
+  <text x="38.0" y="200" font-size="12" fill="#f0f0f0" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" textLength="7.2">*</text>
+
+  <!-- Arrow with the command -->
+  <line x1="236" y1="124" x2="391" y2="124" stroke="#fff" stroke-width="1.5"/>
+  <polygon points="396,124 389,120 389,128" fill="#fff"/>
+  <text x="316" y="115" font-size="11" fill="#ffde59" font-weight="bold" text-anchor="middle">git cog 5678</text>
+
+  <!-- Result -->
+  <rect x="404" y="102" width="204" height="44" fill="#00a89a" rx="4"/>
+  <text x="506" y="119" font-size="10" fill="#fff" text-anchor="middle">Switched to branch</text>
+  <text x="506" y="135" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">feature-JIRA5678</text>
+</svg>

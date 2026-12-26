@@ -1,0 +1,61 @@
+<svg viewBox="0 0 626 192" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="626" height="192" fill="#fff"/>
+
+  <!-- Yellow band -->
+  <rect x="0" y="0" width="626" height="192" fill="#fff283"/>
+
+  <!-- Black card -->
+  <rect x="16" y="16" width="594" height="160" fill="#000000" rx="10"/>
+
+  <!-- Header: star, title, line -->
+  <path d="M38 28 Q39.2 33.8 45 35 Q39.2 36.2 38 42 Q36.8 36.2 31 35 Q36.8 33.8 38 28 Z" fill="#ffde59"/>
+  <text x="594" y="39" font-size="12" fill="#fff" text-anchor="end">git lg2</text>
+  <line x1="32" y1="52" x2="594" y2="52" stroke="#fff" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5">
+
+  <!-- Command -->
+  <text x="32.0" y="72" fill="#ffed50" textLength="56.9" font-weight="bold">$ git lg2</text>
+
+  <!-- Output -->
+  <text x="32.0" y="90" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="90" fill="#ff7898" textLength="44.2">d4d7f4c</text>
+  <text x="95.2" y="90" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="90" fill="#f0f0f0" textLength="63.2">Add biblio</text>
+  <text x="177.4" y="90" fill="#06bdad" textLength="94.8">(25 hours ago -</text>
+  <text x="278.5" y="90" fill="#da4ada" textLength="195.9">Mon, 12 Aug 2019 09:08:31 +0200</text>
+  <text x="474.4" y="90" fill="#06bdad" textLength="6.3">)</text>
+  <text x="487.0" y="90" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="108" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="108" fill="#ff7898" textLength="44.2">fd4950e</text>
+  <text x="95.2" y="108" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="108" fill="#f0f0f0" textLength="56.9">Fix typos</text>
+  <text x="171.0" y="108" fill="#06bdad" textLength="82.2">(2 days ago -</text>
+  <text x="259.5" y="108" fill="#da4ada" textLength="195.9">Sun, 11 Aug 2019 21:34:29 +0200</text>
+  <text x="455.4" y="108" fill="#06bdad" textLength="6.3">)</text>
+  <text x="468.1" y="108" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="126" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="126" fill="#ff7898" textLength="44.2">f5577db</text>
+  <text x="95.2" y="126" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="126" fill="#f0f0f0" textLength="132.7">Change Synonyms title</text>
+  <text x="246.9" y="126" fill="#06bdad" textLength="82.2">(2 days ago -</text>
+  <text x="335.4" y="126" fill="#da4ada" textLength="195.9">Sun, 11 Aug 2019 21:29:37 +0200</text>
+  <text x="531.3" y="126" fill="#06bdad" textLength="6.3">)</text>
+  <text x="543.9" y="126" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="144" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="144" fill="#ff7898" textLength="44.2">e99fb36</text>
+  <text x="95.2" y="144" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="144" fill="#f0f0f0" textLength="145.4">Add post about synonyms</text>
+  <text x="259.5" y="144" fill="#06bdad" textLength="82.2">(2 days ago -</text>
+  <text x="348.0" y="144" fill="#da4ada" textLength="195.9">Sun, 11 Aug 2019 21:27:10 +0200</text>
+  <text x="543.9" y="144" fill="#06bdad" textLength="6.3">)</text>
+  <text x="556.6" y="144" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  <text x="32.0" y="162" fill="#f0f0f0" textLength="6.3">*</text>
+  <text x="44.6" y="162" fill="#ff7898" textLength="44.2">6e8cdcd</text>
+  <text x="95.2" y="162" fill="#f0f0f0" textLength="6.3">-</text>
+  <text x="107.8" y="162" fill="#f0f0f0" textLength="75.8">Fix spelling</text>
+  <text x="190.0" y="162" fill="#06bdad" textLength="82.2">(3 days ago -</text>
+  <text x="278.5" y="162" fill="#da4ada" textLength="195.9">Sat, 10 Aug 2019 10:26:55 +0200</text>
+  <text x="474.4" y="162" fill="#06bdad" textLength="6.3">)</text>
+  <text x="487.0" y="162" fill="#35b0e8" textLength="37.9" font-weight="bold">&lt;ines&gt;</text>
+  </g>
+</svg>

@@ -1,6 +1,8 @@
 ---
 title: "Git cheat-sheet: Aliases"
 tags: ["Git", "Tools"]
+updated: 2026-12-26
+image: /assets/git/git-afa.png
 biblio:
   - title: "StackOverflow: Pretty git branch graphs"
     link: "https://stackoverflow.com/questions/1057564/pretty-git-branch-graphs?page=1&tab=votes#tab-top"
@@ -10,9 +12,41 @@ The only times, I feel like a hacker, a movie hacker, is when I suddenly notice 
 
 As much as I fancy looking like a TV hacker, I still decided to change the essays I write to command line into short poems.
 
-![Git aliases](/assets/git-alias.png)
+![Git aliases](/assets/git/git-alias.png)
 
 {% include toc.html %}
+
+## My `.gitconfig`
+
+Here are all my aliases and settings, ready to be copied into your `~/.gitconfig`. Each of them is explained below.
+
+```ini
+[alias]
+  br = branch
+  a = add
+  aa = add .
+  co = checkout
+  ci = commit
+  cim = commit -m
+  s = status
+  p = push
+  lg = log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+  lg2 = log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr - %C(magenta)%cD%Creset) %C(bold blue)<%an>%Creset' --abbrev-commit
+  f = "!f() { git commit --fixup $1;}; f"
+  fa = "!f() { git commit --fixup $1; git rebase -i --autosquash $1^; }; f"
+  afa = "!f() { git add .; git commit --fixup $1; git rebase -i --autosquash $1^;}; f"
+  acwip = "!f() { git add .; git commit -m wip;}; f"
+  ro = "!f() { git reset HEAD~1; }; f"
+  cog = "!f() { git branch | grep $1 | head -n1 | cut -c 3- | xargs git co;}; f"
+  rebaseToMain = "!f() { m=$(git symbolic-ref refs/remotes/origin/HEAD) && m=${m#refs/remotes/origin/} && git add . && git commit -m wip --allow-empty && git co $m && git pull && git reset --hard origin/$m && git co - && git rebase -i --autosquash $m && git reset HEAD~1; }; f"
+  brs = "!r() { git for-each-ref refs/heads --sort=-committerdate --color=always --format='%(ahead-behind:origin/HEAD)|%(HEAD)%(color:yellow)%(refname:short)|%(color:bold green)%(committerdate:relative)|%(color:blue)%(subject)|%(color:magenta)%(authorname)%(color:reset)' | sed 's/ /|/' | (echo 'ahead|behind|branch|lastcommit|message|author' && cat) | column -ts'|'; }; r"
+
+[rebase]
+  autosquash = true
+
+[pull]
+  rebase = true
+```
 
 ## Level 1 aliases
 
@@ -28,17 +62,7 @@ alias g="git"
 
 From now on `g` is your `git` and all the commands instantly become shorter: `g status`, `g commit`, `g checkout`.
 
-Next, I've looked at the most common `git` commands I am using and have set up git aliases for them:
-```bash
-g config --global alias.br branch
-g config --global alias.a add
-g config --global alias.aa "add ."
-g config --global alias.co checkout
-g config --global alias.ci commit
-g config --global alias.cim "commit -m"
-g config --global alias.s status
-g config --global alias.p push
-```
+Next, I've looked at the most common `git` commands I am using and have set up git aliases for them: `br`, `a`, `aa`, `co`, `ci`, `cim`, `s` and `p`.
 
 The results of this change are commands like `g br` instead of `git branch` and `g ci -m "Fix something"` instead of `git commit -m "Fix something"` and `g s` instead of `git status`.
 
@@ -50,117 +74,129 @@ These are a bit more advanced.
 
 ### `git lg`
 
+```ini
+lg = log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+```
+
 The most famous one is probably the `lg` command. Everybody is using it and I have absolutely no idea, where I got it from. Several versions of it exist, but they are all visualizing the git history as a graph:
 
-![git lg](/assets/git-lg.png)
+![git lg](/assets/git/git-lg.svg)
 
-To set up `g lg` it might be easier to modify the `~/.gitconfig` file instead of calling the `git config` command.
+Alternatively, `g lg2` gives:
 
-For the above result, I've set up the below alias and called `g lg`.
-```bash
-[alias]
-  lg = log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+```ini
+lg2 = log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr - %C(magenta)%cD%Creset) %C(bold blue)<%an>%Creset' --abbrev-commit
 ```
 
-Alternatively, a slightly different print is bellow:
-```bash
-[alias]
- lg2 = log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr - %C(magenta)%cD%Creset) %C(bold blue)<%an>%Creset' --abbrev-commit
-```
-
-![git lg 2](/assets/Git-lg-2.png)
+![git lg2](/assets/git/git-lg2.svg)
 
 ### `git afa`
 
-A common workflow at my current team is to amend existing commits. We strive to create a clean git history by squashing certain commits together. The only problem is that it takes a few commands to accomplish this and it gets awfully repetitive over time.
+```ini
+f = "!f() { git commit --fixup $1;}; f"
+fa = "!f() { git commit --fixup $1; git rebase -i --autosquash $1^; }; f"
+afa = "!f() { git add .; git commit --fixup $1; git rebase -i --autosquash $1^;}; f"
+```
 
-Git already supports this process. By calling `git commit --fixup 4dfa2350` a new commit is created, which can later be autosquashed.
+I have 3 commits and I want to change the 3rs one, not the last one.
 
-If this is our current history:
 ```bash
 $ git lg -3
-* 276a275 - (HEAD -> master) Commit C (9 minutes ago) <ines>
-* deecdf2 - Commit B (10 minutes ago) <ines>
-* 045f234 - Commit A (10 minutes ago) <ines>
+* 276a275 - (HEAD -> my_branch) Add logout button (9 minutes ago) <ines>
+* deecdf2 - Add password reset (10 minutes ago) <ines>
+* 045f234 - Add login form (10 minutes ago) <ines>
 ```
-and we modify the file `file_A.jpg` and call
-```bash
-$ git add file_A.jpg
-$ git commit --fixup 045f234
-```
-a new commit is created and it looks like this:
-```bash
-$ git lg -4
-* af7c976 - (HEAD -> master) fixup! Commit A (15 seconds ago) <ines>
-* 276a275 - Commit C (12 minutes ago) <ines>
-* deecdf2 - Commit B (12 minutes ago) <ines>
-* 045f234 - Commit A (13 minutes ago) <ines>
-```
-.
 
-The next thing to do would be to rebase the commits:
-```bash
-$ git rebase -i --autosquash
-```
-which opens the window:
-```vim
-  pick 045f234 Commit A
-  fixup af7c976 fixup! Commit A
-  pick deecdf2 Commit B
-  pick 276a275 Commit C
-```
-. As you can see our newly created commit is already marked that it will modify *Commit A*.
+I don't want to create a new commit "Fix typo", I want to **amend**, **fixup** the 3rd commit.
 
-But as I said, this is a lengthy affair, thus I have set up the following aliases to make the process shorter:
+I can do this by changing the files and calling:
 
 ```bash
-[alias]
-  f = "!f() { git commit --fixup $1;}; f"
-  fa = "!f() { git commit --fixup $1; git rebase -i --autosquash $1^; }; f"
-  afa = "!f() { git add .; fir commit --fixup $1; git rebase -i --autosquash $1^;}; f"
+$ git afa 045f234
 ```
- `g f xxx` only creates the desired commit, `g fa xxx` also triggers a rebase and `g afa xxx` first commits all files before it creates a fixup-commit and triggers a rebase.
 
-### Always have `autosquash` on
+And the fix is inside the commit "Add login form":
 
-In my experience this git setting should always be turned on. It is annoying to have to remember to add  `--autosquash` to your `rebase` commands. Whenever you do a rebase, git should check if you've marked any commits as `fixup`s and offer to merge them. By default this setting is off, but to turn it one, just do:
+![git afa](/assets/git/git-afa.svg)
 
+#### How it works
+
+Git already supports this process. `git commit --fixup 045f234` creates a `fixup` commit, which can then be merged into commit `045f234` with `rebase`-ing with `--autosquash`. 
+
+I have 3 aliases for this:
+
+| Alias | Creates the `fixup` commit | Rebases | Adds all files |
+|---|---|---|---|
+| `git f 045f234` | ✅ | | |
+| `git fa 045f234` | ✅ | ✅ | |
+| `git afa 045f234` | ✅ | ✅ | ✅ |
+
+These commands rewrite history, which means you then have to force push (`git push --force`).
+
+### `git acwip` and `git ro`
+
+```ini
+acwip = "!f() { git add .; git commit -m wip;}; f"
+ro = "!f() { git reset HEAD~1; }; f"
 ```
-git config --global rebase.autosquash true
+
+These two are for when I am in the middle of something and have to switch to another branch. Their full names are: 
+- `acwip` = add + commit as WIP
+- `ro` = reset last commit
+
+`g acwip` adds all files and commits them with the message `wip` (work in progress). When I come back to the branch, `g ro` removes that last commit, but keeps all the changes in my files.
+
+![git acwip and git ro](/assets/git/git-acwip.svg)
+
+### `git brs`
+
+```bash
+git for-each-ref refs/heads --sort=-committerdate --color=always \
+  --format='%(ahead-behind:origin/HEAD)|%(HEAD)%(color:yellow)%(refname:short)|%(color:bold green)%(committerdate:relative)|%(color:blue)%(subject)|%(color:magenta)%(authorname)%(color:reset)' |
+sed 's/ /|/' |
+(echo 'ahead|behind|branch|lastcommit|message|author' && cat) |
+column -ts'|'
 ```
+
+This one is for finding what I worked on last Friday. It lists branches, sorted by last commit.
+
+![git brs](/assets/git/git-brs.svg)
+
+### `git rebaseToMain`
+
+This one rebases my current branch to the latest `main` (or `master`), even when I have uncommitted changes. It has its own post: [Git script `git rebaseToMaster`]({% post_url 2024-12-16-rebase-to-master %}).
 
 ### `git cog`
 
-Last but not least is my grep-ified checkout command:
-
-```bash
-[alias]
-  cog=!f() { git branch | grep $1 | head -n1 | cut -c 3- | xargs git co;}; f
+```ini
+cog = "!f() { git branch | grep $1 | head -n1 | cut -c 3- | xargs git co;}; f"
 ```
 
-I don't know about you, but I really do not manage to keep the number of my local branches below 15. If they are only at 15, I am actually pretty happy. There are always 1 or 2 big ones, from which I am splitting of commits for actual pull requests, then there are a few of open pull requests in review, then there are a few experimental ones and a few, where I am researching something or preparing a presentation for something, then there are many from other team members, which I daily review, ... . Maybe I'm just bad at cleaning up or I just take up too much work. Anyway, I set up the above command to help me out.
+Last but not least is my `grep`-ified `checkout` command.
 
-The command runs `grep` over the list of all my git branches and checkouts the first one, which has the provided string in its name. Example:
+I always have tons of local branches, I don't know how to keep their number down.
 
-```bash
-ines: ~/repo (master)$ g br
-  feature-JIRA123
-  feature-JIRA5678
-  poc-clouds-blue
-  poc-light-green
-* master
-  pr-1010
+There are always 1 or 2 big ones, from which I am splitting of commits for actual pull requests, then there are a few of open pull requests in review, then there are a few experimental ones and a few, where I am researching something or preparing a presentation for something, then there are many from other team members, which I daily review, ... . Maybe I'm just bad at cleaning up, or I just take up too much work. Anyway, I set up this command to help me out.
 
-ines: ~/repo (master)$ g cog "blue"
-Switched to branch 'poc-clouds-blue'
+`g cog 5678` switches to the first branch that has `5678` in its name. So, I don't have to type `git checkout feature-JIRA5678`:
 
-ines: ~/repo (poc-clouds-blue)$ g br
-  feature-JIRA123
-  feature-JIRA5678
-* poc-clouds-blue
-  poc-light-green
-  master
-  pr-1010
-```
+![git cog](/assets/git/git-cog.svg)
 
+If more than one branch matches, it takes the first one in the list: `g cog feature` would switch to `feature-JIRA123`.
+
+## Settings
+
+### Always have `autosquash` on
+
+This setting should simply always be ON. It is annoying to have to remember to add  `--autosquash` to your `rebase` commands. Whenever you do a rebase, git should check if you've marked any commits as `fixup`s and offer to merge them. By default this setting is off, so turn it on with `autosquash = true`.
+
+### Always `rebase` on `pull`
+
+Same as above, the way `git` is used in modern companies, we mostly only ever `pull` the `master` branch. We work on our own branches, by ourselves, so those never get into a state, where the remote and the local version would need to be merged. But, our local version does need to be moved to the latest `master` from time to time.
+
+If you run `git pull` on `my_branch`, but you and remote have new commits, `git` will ask you if you want to `merge` or `rebase`. We want `rebase` 99.999% of the time.
+
+So, set `pull.rebase` to `true` and `git` won't ask anymore.
+
+## Conclusion
 Hopefully, some of these commands are helpful to you. At the very least, they show that any kind of workflow can be fully or partially automated.
