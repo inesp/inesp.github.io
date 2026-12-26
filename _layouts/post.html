@@ -59,7 +59,7 @@ layout: default
       {% assign next = series_posts[next_index] %}
       {% if next %}
       <h2>Next chapter</h2>
-      <p>⏭️ <a href="{{ next.url | relative_url }}">{{ next.title }}</a></p>
+      {% include post_preview.html slug=next.slug %}
       {% elsif page.no_next != true %}
       <h2>Next chapter</h2>
       <p>⏭️ <em>To be continued...</em></p>
