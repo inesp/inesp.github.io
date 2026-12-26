@@ -1,0 +1,47 @@
+<svg viewBox="0 0 520 160" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="520" height="160" fill="#fff"/>
+  <defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0,0 6,3 0,6" fill="#212529"/></marker><marker id="arrow-gray" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0,0 6,3 0,6" fill="#adb5bd"/></marker></defs>
+
+  <!-- THE TASK send_invoice, the worker dies after the 3rd step -->
+  <text x="16" y="22" font-size="11" fill="#212529" font-weight="bold" text-anchor="start">send_invoice</text>
+  <rect x="16" y="36" width="80" height="40" fill="#4a9c6d" rx="4"/>
+  <text x="56" y="60" font-size="10" fill="#fff" font-weight="bold" text-anchor="middle">start</text>
+  <line x1="96" y1="56" x2="107" y2="56" stroke="#212529" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="111" y="36" width="80" height="40" fill="#4a9c6d" rx="4"/>
+  <text x="151" y="54" font-size="10" fill="#fff" font-weight="bold" text-anchor="middle">load</text>
+  <text x="151" y="67" font-size="10" fill="#fff" font-weight="bold" text-anchor="middle">customer</text>
+  <line x1="191" y1="56" x2="202" y2="56" stroke="#212529" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="206" y="36" width="80" height="40" fill="#4a9c6d" rx="4"/>
+  <text x="246" y="54" font-size="10" fill="#fff" font-weight="bold" text-anchor="middle">generate</text>
+  <text x="246" y="67" font-size="10" fill="#fff" font-weight="bold" text-anchor="middle">invoice</text>
+  <line x1="286" y1="56" x2="302" y2="56" stroke="#212529" stroke-width="1.5"/>
+
+  <!-- THE CRASH -->
+  <circle cx="312" cy="56" r="10" fill="#fd456f"/>
+  <path d="M 308 52 L 316 60 M 316 52 L 308 60" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="312" y="22" font-size="10" fill="#fd456f" font-weight="bold" text-anchor="middle">the worker dies</text>
+  <line x1="312" y1="27" x2="312" y2="43" stroke="#fd456f" stroke-width="1"/>
+
+  <!-- never happened -->
+  <rect x="338" y="36" width="86" height="40" fill="#fff" rx="4" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="381" y="54" font-size="10" fill="#6c757d" font-weight="bold" text-anchor="middle">email</text>
+  <text x="381" y="67" font-size="10" fill="#6c757d" font-weight="bold" text-anchor="middle">the invoice</text>
+  <line x1="424" y1="56" x2="434" y2="56" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arrow-gray)"/>
+  <rect x="438" y="36" width="68" height="40" fill="#fff" rx="4" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="472" y="60" font-size="10" fill="#6c757d" font-weight="bold" text-anchor="middle">done</text>
+
+  <!-- SIDE EFFECTS: what we can find afterwards -->
+  <rect x="20" y="112" width="72" height="32" fill="#ffed50" rx="3" stroke="#e7d749" stroke-width="1"/>
+  <text x="56" y="132" font-size="9" fill="#212529" font-weight="bold" text-anchor="middle">log: started</text>
+  <line x1="56" y1="76" x2="56" y2="108" stroke="#212529" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arrow)"/>
+  <path d="M 216 116 L 216 140 A 30 6 0 0 0 276 140 L 276 116" fill="#35b0e8"/>
+  <ellipse cx="246" cy="116" rx="30" ry="6" fill="#7cc8ee"/>
+  <text x="246" y="137" font-size="9" fill="#fff" font-weight="bold" text-anchor="middle">invoice</text>
+  <line x1="246" y1="76" x2="246" y2="106" stroke="#212529" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arrow)"/>
+  <rect x="355" y="112" width="52" height="32" fill="#fff" rx="3" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <path d="M 355 112 L 381 130 L 407 112" fill="none" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="381" y1="76" x2="381" y2="108" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arrow-gray)"/>
+  <rect x="436" y="112" width="72" height="32" fill="#fff" rx="3" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="472" y="132" font-size="9" fill="#6c757d" font-weight="bold" text-anchor="middle">log: finished</text>
+  <line x1="472" y1="76" x2="472" y2="108" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arrow-gray)"/>
+</svg>

@@ -7,8 +7,7 @@
   <text x="392" y="22" font-size="9" fill="#6c757d" font-weight="bold" letter-spacing="0.5">at the worker</text>
 
   <!-- ROW: acked before running -->
-  <text x="16" y="60" font-size="10" fill="#212529" font-weight="bold">acked before running</text>
-  <text x="16" y="74" font-size="8.5" fill="#6c757d">(Celery's default)</text>
+  <text x="16" y="66" font-size="10" fill="#212529" font-weight="bold">acked before running</text>
   <rect x="186" y="38" width="170" height="48" fill="#f7f7f7" rx="6"/>
   <line x1="360" y1="62" x2="384" y2="62" stroke="#212529" stroke-width="1.5" marker-end="url(#arrow)"/>
 
@@ -20,8 +19,7 @@
   <text x="456" y="66" font-size="9" fill="#212529" font-weight="bold">running</text>
 
   <!-- ROW: acked after running -->
-  <text x="16" y="124" font-size="10" fill="#212529" font-weight="bold">acked after running</text>
-  <text x="16" y="138" font-size="8.5" fill="#6c757d">(Spring AMQP, SQS)</text>
+  <text x="16" y="130" font-size="10" fill="#212529" font-weight="bold">acked after running</text>
   <rect x="186" y="102" width="170" height="48" fill="#f7f7f7" rx="6"/>
   <line x1="360" y1="126" x2="384" y2="126" stroke="#212529" stroke-width="1.5" marker-end="url(#arrow)"/>
 
@@ -32,8 +30,8 @@
   <path d="M 428 119 L 438.0 126.7 L 448 119" fill="none" stroke="#c9b800" stroke-width="1"/>
   <text x="456" y="130" font-size="9" fill="#212529" font-weight="bold">running</text>
 
-  <!-- ROW: BullMQ -->
-  <text x="16" y="188" font-size="10" fill="#212529" font-weight="bold">BullMQ</text>
+  <!-- ROW: every job kept as a record -->
+  <text x="16" y="194" font-size="10" fill="#212529" font-weight="bold">every job kept as a record</text>
   <rect x="186" y="166" width="170" height="48" fill="#f7f7f7" rx="6"/>
   <line x1="360" y1="190" x2="384" y2="190" stroke="#212529" stroke-width="1.5" marker-end="url(#arrow)"/>
 

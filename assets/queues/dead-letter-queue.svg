@@ -1,0 +1,50 @@
+<svg viewBox="0 0 520 206" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="520" height="206" fill="#fff"/>
+  <defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0,0 6,3 0,6" fill="#212529"/></marker><marker id="arrow-gray" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0,0 6,3 0,6" fill="#adb5bd"/></marker></defs>
+
+  <!-- THE NORMAL QUEUE, the oldest task is on the right -->
+  <text x="16" y="44" font-size="11" fill="#212529" font-weight="bold" text-anchor="start">queue</text>
+  <path d="M 130 20 L 360 20 A 9 20 0 0 1 360 60 L 130 60 A 9 20 0 0 1 130 20 Z" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+  <ellipse cx="360" cy="40" rx="9" ry="20" fill="none" stroke="#212529" stroke-width="1.5"/>
+  <rect x="140" y="33" width="20" height="14" fill="#ffed50" stroke="#c9b800" stroke-width="1" rx="1.5"/>
+  <path d="M 140 33 L 150 40.7 L 160 33" fill="none" stroke="#c9b800" stroke-width="1"/>
+  <rect x="170" y="33" width="20" height="14" fill="#ffed50" stroke="#c9b800" stroke-width="1" rx="1.5"/>
+  <path d="M 170 33 L 180 40.7 L 190 33" fill="none" stroke="#c9b800" stroke-width="1"/>
+  <rect x="230" y="33" width="20" height="14" fill="#ffed50" stroke="#c9b800" stroke-width="1" rx="1.5"/>
+  <path d="M 230 33 L 240 40.7 L 250 33" fill="none" stroke="#c9b800" stroke-width="1"/>
+  <rect x="260" y="33" width="20" height="14" fill="#ffed50" stroke="#c9b800" stroke-width="1" rx="1.5"/>
+  <path d="M 260 33 L 270 40.7 L 280 33" fill="none" stroke="#c9b800" stroke-width="1"/>
+  <rect x="290" y="33" width="20" height="14" fill="#ffed50" stroke="#c9b800" stroke-width="1" rx="1.5"/>
+  <path d="M 290 33 L 300 40.7 L 310 33" fill="none" stroke="#c9b800" stroke-width="1"/>
+  <rect x="200" y="33" width="20" height="14" fill="#fff" stroke="#adb5bd" stroke-width="1" stroke-dasharray="2,2" rx="1.5"/>
+  <path d="M 200 33 L 210 40.7 L 220 33" fill="none" stroke="#adb5bd" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="320" y="33" width="20" height="14" fill="#fff" stroke="#adb5bd" stroke-width="1" stroke-dasharray="2,2" rx="1.5"/>
+  <path d="M 320 33 L 330 40.7 L 340 33" fill="none" stroke="#adb5bd" stroke-width="1" stroke-dasharray="2,2"/>
+  <line x1="371" y1="40" x2="428" y2="40" stroke="#212529" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <polygon points="461.3,36.1 465.7,36.8 465.7,43.2 461.3,43.9 461.2,44.3 464.1,47.6 460.0,52.5 456.1,50.3 455.9,50.5 455.9,54.9 449.6,56.0 448.1,51.8 447.8,51.8 444.9,55.2 439.4,52.0 440.9,47.8 440.7,47.6 436.4,48.4 434.2,42.4 438.0,40.2 438.0,39.8 434.2,37.6 436.4,31.6 440.7,32.4 440.9,32.2 439.4,28.0 444.9,24.8 447.8,28.2 448.1,28.2 449.6,24.0 455.9,25.1 455.9,29.5 456.1,29.7 460.0,27.5 464.1,32.4 461.2,35.7" fill="#06bdad"/>
+  <circle cx="450" cy="40" r="5" fill="#fff"/>
+  <text x="474" y="44" font-size="10" fill="#212529" font-weight="bold" text-anchor="start">worker</text>
+
+  <!-- THREE WAYS OUT -->
+  <line x1="210" y1="62" x2="210" y2="144" stroke="#212529" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="179" y="90" width="62" height="18" fill="#e6a000" rx="9"/>
+  <text x="210" y="102.5" font-size="9.5" fill="#fff" font-weight="bold" text-anchor="middle">expired</text>
+  <line x1="330" y1="62" x2="330" y2="144" stroke="#212529" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="292" y="90" width="76" height="18" fill="#35b0e8" rx="9"/>
+  <text x="330" y="102.5" font-size="9.5" fill="#fff" font-weight="bold" text-anchor="middle">pushed out</text>
+  <line x1="450" y1="62" x2="450" y2="144" stroke="#212529" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="417" y="90" width="66" height="18" fill="#fd456f" rx="9"/>
+  <text x="450" y="102.5" font-size="9.5" fill="#fff" font-weight="bold" text-anchor="middle">rejected</text>
+
+  <!-- THE DEAD-LETTER QUEUE catches them -->
+  <text x="16" y="165" font-size="11" fill="#212529" font-weight="bold" text-anchor="start">dead-letter</text>
+  <text x="16" y="179" font-size="11" fill="#212529" font-weight="bold" text-anchor="start">queue</text>
+  <path d="M 130 150 L 484 150 A 9 20 0 0 1 484 190 L 130 190 A 9 20 0 0 1 130 150 Z" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+  <ellipse cx="484" cy="170" rx="9" ry="20" fill="none" stroke="#212529" stroke-width="1.5"/>
+  <rect x="200" y="163" width="20" height="14" fill="#e6a000" stroke="#fff" stroke-width="1" rx="1.5"/>
+  <path d="M 200 163 L 210 170.7 L 220 163" fill="none" stroke="#fff" stroke-width="1"/>
+  <rect x="320" y="163" width="20" height="14" fill="#35b0e8" stroke="#fff" stroke-width="1" rx="1.5"/>
+  <path d="M 320 163 L 330 170.7 L 340 163" fill="none" stroke="#fff" stroke-width="1"/>
+  <rect x="440" y="163" width="20" height="14" fill="#fd456f" stroke="#fff" stroke-width="1" rx="1.5"/>
+  <path d="M 440 163 L 450 170.7 L 460 163" fill="none" stroke="#fff" stroke-width="1"/>
+</svg>
