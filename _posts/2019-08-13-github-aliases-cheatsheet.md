@@ -164,7 +164,9 @@ This one is for finding what I worked on last Friday. It lists branches, sorted 
 
 ### `git rebaseToMain`
 
-This one rebases my current branch to the latest `main` (or `master`), even when I have uncommitted changes. It has its own post: [Git script `git rebaseToMaster`]({% post_url 2024-12-16-rebase-to-master %}).
+This one rebases my current branch to the latest `main` (or `master`), even when I have uncommitted changes. It has its own post:
+
+{% include post_preview.html slug="rebase-to-master" %}
 
 ### `git cog`
 
