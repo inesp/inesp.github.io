@@ -72,6 +72,14 @@ exclude:
   - docs
   - Gemfile
   - Gemfile.lock
+  - README.md
+  - Makefile
+  - package.json
+  - scripts
+  - drawio files
+  - favicon source.png
+  - images/favicon source.png
+  - images/favicon_package_v0.16.zip
   - node_modules
   - vendor/bundle/
   - vendor/cache/
