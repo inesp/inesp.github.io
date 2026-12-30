@@ -59,6 +59,10 @@ h1 .career-icon {
     letter-spacing: 0.05em;
     text-transform: uppercase;
     color: $color-gray-4;
+
+    @media (max-width: 575.98px) {
+      flex-basis: auto;
+    }
   }
 
   .where-next-series {
