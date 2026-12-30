@@ -21,6 +21,8 @@ biblio:
       link: https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html
     - title: "Kafka: consumer configs (enable.auto.commit, auto.commit.interval.ms, max.poll.interval.ms)"
       link: https://kafka.apache.org/documentation/#consumerconfigs
+    - title: "Stripe: Idempotent requests"
+      link: https://docs.stripe.com/api/idempotent_requests
 ---
 
 Many task libraries offer 2 kinds of message acknowledgements: early and late. Late is superior to early, but none is fool-proof and it comes with strings.

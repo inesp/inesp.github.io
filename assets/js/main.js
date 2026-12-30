@@ -14,9 +14,9 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 
-/* Lightbox for images - click to view larger */
+/* Lightbox for images - click to view larger. Images inside links just follow the link. */
 document.addEventListener("DOMContentLoaded", function () {
-  document.querySelectorAll("article img").forEach(function (img) {
+  document.querySelectorAll("article img:not(a img)").forEach(function (img) {
     img.style.cursor = "zoom-in";
     img.addEventListener("click", function () {
       var overlay = document.createElement("div");

@@ -1,0 +1,51 @@
+<svg viewBox="0 0 640 344" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="640" height="344" fill="#fff"/>
+
+  <!-- Yellow band -->
+  <rect x="0" y="0" width="640" height="344" fill="#fff283"/>
+
+  <!-- Black card -->
+  <rect x="16" y="16" width="608" height="312" fill="#000000" rx="10"/>
+
+  <!-- Header: star, title, line -->
+  <path d="M38 28 Q39.2 33.8 45 35 Q39.2 36.2 38 42 Q36.8 36.2 31 35 Q36.8 33.8 38 28 Z" fill="#ffde59"/>
+  <text x="608" y="39" font-size="12" fill="#fff" text-anchor="end">called inside the transaction, enqueued after it</text>
+  <line x1="32" y1="52" x2="608" y2="52" stroke="#fff" stroke-width="1.5"/>
+
+  <!-- The DB transaction: starts with BEGIN, ends with COMMIT or ROLLBACK -->
+  <path d="M60.75 212 V74.75 Q60.75 68.75 66.75 68.75 H601.25 Q607.25 68.75 607.25 74.75 V212" fill="none" stroke="#ffed50" stroke-width="1.5"/>
+  <text x="596" y="90" font-size="10" fill="#ffed50" text-anchor="end">DB transaction</text>
+  <g font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="bold">
+    <text x="72" y="90" fill="#ffed50">BEGIN</text>
+    <text x="84" y="118" fill="#fff">create_user()</text>
+    <!-- Dashed = only registered, nothing happens yet -->
+    <rect x="72.75" y="130.75" width="290.5" height="32.5" rx="4" fill="none" stroke="#35b0e8" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="84" y="151" fill="#35b0e8">after_commit(enqueue(subscribe_user))</text>
+    <text x="84" y="188" fill="#fff">add_user_to_org()</text>
+  </g>
+  <text x="376" y="143" font-size="11.5" fill="#fff" font-weight="bold">We call it here,</text>
+  <text x="376" y="158" font-size="11.5" fill="#fff" font-weight="bold">but nothing is enqueued yet</text>
+
+  <!-- Ending 1: COMMIT, the task is enqueued -->
+  <rect x="60" y="206" width="304" height="34" rx="6" fill="#ffed50"/>
+  <text x="84" y="227" font-size="12" fill="#212529" font-weight="bold" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace">COMMIT</text>
+  <text x="352" y="227" font-size="11" fill="#212529" text-anchor="end">all went well</text>
+  <line x1="218" y1="243" x2="218" y2="252" stroke="#fff" stroke-width="1.5"/>
+  <polygon points="218,259 214,251 222,251" fill="#fff"/>
+  <rect x="72" y="264" width="292" height="44" rx="4" fill="#35b0e8"/>
+  <text x="84" y="282" font-size="12" fill="#fff" font-weight="bold" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace">enqueue(subscribe_user)</text>
+  <text x="84" y="299" font-size="11" fill="#fff" font-weight="bold">The task is enqueued here</text>
+
+  <!-- Ending 2: ROLLBACK, nothing is enqueued -->
+  <rect x="370" y="206" width="238" height="34" rx="6" fill="#fd456f"/>
+  <text x="382" y="227" font-size="12" fill="#fff" font-weight="bold" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace">ROLLBACK</text>
+  <text x="596" y="227" font-size="11" fill="#fff" text-anchor="end">something failed</text>
+  <line x1="489" y1="243" x2="489" y2="252" stroke="#adb5bd" stroke-width="1.5"/>
+  <polygon points="489,259 485,251 493,251" fill="#adb5bd"/>
+  <rect x="376.75" y="264.75" width="230.5" height="42.5" rx="4" fill="none" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="492" y="290" font-size="11.5" fill="#adb5bd" font-weight="bold" text-anchor="middle">Nothing is enqueued</text>
+
+  <!-- From the call to the moment it really runs -->
+  <path d="M70 147 C30 147 30 286 62 286" fill="none" stroke="#ff7898" stroke-width="1.5"/>
+  <polygon points="70,286 62,282 62,290" fill="#ff7898"/>
+</svg>

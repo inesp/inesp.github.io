@@ -5,48 +5,74 @@
 @import "colors";
 
 details.toc {
+  $line: linear-gradient(to right, $color-red-bright, $color-yellow-dark);
+
   border: none;
-  border-left: 4px solid $color-yellow-dark;
-  padding: 0.5rem 1rem;
+  padding: 1rem 0;
   margin-bottom: 2rem;
-  background: $color-yellow-light;
+  background: $line top / 100% 4px no-repeat, $line bottom / 100% 2px no-repeat;
 
   summary {
-    font-size: 0.95rem;
-    font-weight: 600;
-    color: $color-yellow-dark-2;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: $color-text;
   }
 
-  ol, ul {
-    margin: 0;
-    padding-left: 1.5rem;
-    font-size: 0.9rem;
+  nav > ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.75rem;
+    list-style-type: decimal;
 
-    li {
-      margin-bottom: 0.3rem;
-      padding-left: 0.25rem;
+    @media (min-width: 768px) {
+      columns: 2;
+      column-gap: 2rem;
     }
 
-    // Nested levels
-    ol, ul {
-      margin-top: 0.3rem;
-      padding-left: 1.25rem;
-      list-style-type: circle;
+    > li {
+      break-inside: avoid;
+    }
+  }
+
+  ul ul {
+    margin: 0.25rem 0 0;
+    padding-left: 1.25rem;
+    list-style-type: circle;
+  }
+
+  li {
+    margin-bottom: 0.25rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+
+    &::marker {
+      color: $color-text-muted;
     }
   }
 
   a {
     color: $color-text;
-    text-decoration: none;
+    font-size: inherit;
+    text-decoration: underline;
+    text-decoration-color: $color-gray-2;
+    text-underline-offset: 3px;
 
     &:hover {
       color: $color-hover-red;
     }
   }
 
+  code {
+    padding: 0;
+    border: none;
+    background: none;
+    color: inherit;
+    font-size: 0.95em;
+  }
+
   // Rabbit hole items added by JS
   .toc-rabbit-hole {
     list-style: none;
+    counter-increment: list-item 0; // don't use up a chapter number
 
     .rabbit-emoji {
       font-size: 0.8rem;

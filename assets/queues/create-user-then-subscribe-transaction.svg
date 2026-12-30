@@ -1,0 +1,65 @@
+<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="640" height="404" fill="#fff"/>
+
+  <!-- Yellow band -->
+  <rect x="0" y="0" width="640" height="404" fill="#fff283"/>
+
+  <!-- Black card -->
+  <rect x="16" y="16" width="608" height="372" fill="#000000" rx="10"/>
+
+  <!-- Header: star, title, line -->
+  <path d="M38 28 Q39.2 33.8 45 35 Q39.2 36.2 38 42 Q36.8 36.2 31 35 Q36.8 33.8 38 28 Z" fill="#ffde59"/>
+  <text x="608" y="39" font-size="12" fill="#fff" text-anchor="end">a new user signs up</text>
+  <line x1="32" y1="52" x2="608" y2="52" stroke="#fff" stroke-width="1.5"/>
+
+  <!-- TASK 1, all of it inside one DB transaction -->
+  <text x="32" y="75" font-size="11" fill="#ffde59" font-weight="bold">TASK 1: create_user</text>
+  <rect x="32.75" y="84.75" width="272.5" height="264.5" rx="6" fill="none" stroke="#ffed50" stroke-width="1.5"/>
+  <text x="44" y="102" font-size="10" fill="#ffed50" font-weight="bold" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace">BEGIN</text>
+  <text x="293" y="102" font-size="10" fill="#ffed50" text-anchor="end">DB transaction</text>
+  <!-- "..." = other work before our inserts -->
+  <circle cx="161" cy="112" r="2" fill="#fff"/><circle cx="169" cy="112" r="2" fill="#fff"/><circle cx="177" cy="112" r="2" fill="#fff"/>
+  <line x1="169" y1="117" x2="169" y2="123" stroke="#fff" stroke-width="1.5"/>
+  <polygon points="169,128 165,121 173,121" fill="#fff"/>
+  <rect x="44" y="130" width="250" height="44" fill="#00a89a" rx="4"/>
+  <text x="56" y="148" font-size="12" fill="#fff" font-weight="bold">Create the user</text>
+  <text x="56" y="164" font-size="10" fill="#fff" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace">INSERT INTO users ... (id=123)</text>
+  <line x1="169" y1="176" x2="169" y2="182" stroke="#fff" stroke-width="1.5"/>
+  <polygon points="169,187 165,180 173,180" fill="#fff"/>
+  <rect x="44" y="190" width="250" height="44" fill="#35b0e8" rx="4"/>
+  <text x="56" y="208" font-size="12" fill="#fff" font-weight="bold">Trigger task 2</text>
+  <text x="56" y="224" font-size="10" fill="#fff" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace">enqueue(subscribe_user, 123)</text>
+  <line x1="169" y1="236" x2="169" y2="242" stroke="#fff" stroke-width="1.5"/>
+  <polygon points="169,247 165,240 173,240" fill="#fff"/>
+  <rect x="44" y="250" width="250" height="44" fill="#00a89a" rx="4"/>
+  <text x="56" y="268" font-size="12" fill="#fff" font-weight="bold">Add her to her company's organization</text>
+  <text x="56" y="284" font-size="10" fill="#fff" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace">INSERT INTO org_members ...</text>
+  <line x1="169" y1="296" x2="169" y2="302" stroke="#fff" stroke-width="1.5"/>
+  <polygon points="169,307 165,300 173,300" fill="#fff"/>
+  <!-- COMMIT closes the transaction, only now is the user visible to others -->
+  <rect x="32" y="312" width="274" height="38" rx="6" fill="#ffed50"/>
+  <text x="169" y="335" font-size="12" fill="#212529" font-weight="bold" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace">COMMIT</text>
+  <line x1="306" y1="331" x2="350" y2="331" stroke="#ffed50" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="358" y="335" font-size="12" fill="#ffed50" font-weight="bold">Row now visible to other sessions</text>
+
+  <!-- "..." = more work after the COMMIT -->
+  <line x1="169" y1="352" x2="169" y2="358" stroke="#fff" stroke-width="1.5"/>
+  <polygon points="169,363 165,356 173,356" fill="#fff"/>
+  <circle cx="161" cy="371" r="2" fill="#fff"/><circle cx="169" cy="371" r="2" fill="#fff"/><circle cx="177" cy="371" r="2" fill="#fff"/>
+
+  <!-- Task 1 triggers task 2, the arrow leaves the transaction -->
+  <path d="M296 212 C330 212 314 181 345 181" fill="none" stroke="#ff7898" stroke-width="1.5"/>
+  <polygon points="352,181 344,177 344,185" fill="#ff7898"/>
+
+  <!-- TASK 2: runs before the COMMIT, so there is no user yet -->
+  <text x="358" y="140" font-size="11" fill="#ffde59" font-weight="bold">TASK 2: subscribe_user</text>
+  <rect x="358" y="150" width="250" height="62" fill="#fd456f" rx="4"/>
+  <text x="370" y="168" font-size="12" fill="#fff" font-weight="bold">Load the user</text>
+  <text x="370" y="184" font-size="10" fill="#fff" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace">SELECT * FROM users WHERE id=123</text>
+  <text x="370" y="202" font-size="10" fill="#fff" font-weight="bold" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace">User id=123 could not be found</text>
+  <line x1="483" y1="214" x2="483" y2="222" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="483,226 479,219 487,219" fill="#adb5bd"/>
+  <rect x="358.75" y="228.75" width="248.5" height="42.5" rx="4" fill="none" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="370" y="246" font-size="12" fill="#adb5bd" font-weight="bold">Subscribe her to the newsletter</text>
+  <text x="370" y="262" font-size="10" fill="#adb5bd">never happens</text>
+</svg>

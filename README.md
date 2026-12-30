@@ -75,7 +75,7 @@ After upgrading, commit `Gemfile.lock` and `.ruby-version`.
 
 ## Deployment
 
-Pushes to `master` automatically deploy via GitHub Actions (`.github/workflows/deploy.yml`).
+Pushes to `master` automatically deploy via GitHub Actions (`.github/workflows/deploy.yml`). The same workflow also runs every morning, so a post with a future date that is already on `master` appears on its own once its date arrives.
 
 ## Draft branches and the private backup repo
 
