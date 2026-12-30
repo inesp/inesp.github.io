@@ -2,6 +2,8 @@
 layout: page
 title: Style Guide
 permalink: /styleguide/
+sitemap: false
+noindex: true
 ---
 
 A reference of custom CSS classes available for use in blog posts.
