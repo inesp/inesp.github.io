@@ -3,6 +3,8 @@ name: Deploy Jekyll to GitHub Pages
 on:
   push:
     branches: ["master"]
+  schedule:
+    - cron: "17 7 * * *"  # daily at 07:17 UTC, publishes posts whose date has arrived
   workflow_dispatch:
 
 env:
